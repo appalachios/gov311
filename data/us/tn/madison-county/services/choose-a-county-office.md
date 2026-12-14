@@ -8,7 +8,7 @@ sources:
   - "https://www.ctas.tennessee.edu/county/madison"
   - "https://comptroller.tn.gov/office-functions/pa/gisredistricting/municipal-boundaries.html"
   - "https://tnecd.com/?force_download=129209"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: source-checked
 ---
@@ -17,7 +17,7 @@ For county records or services, start with the office responsible for the record
 
 - **County Clerk.** For vehicle titles, registration and marriage licenses, call **(731) 427-6022**.
 
-- **Register of Deeds.** For recorded deeds, plats and easements, call **(731) 423-6089**.
+- **Register of Deeds.** For recorded deeds, plats and easements, call **731-423-6028**. [Get a deed](get-a-deed.md) · [Office contact](https://www.madisoncountytn.gov/118/Register-of-Deeds)
 
 - **Assessor of Property.** For property descriptions and assessments, call **(731) 423-6063**.
 
