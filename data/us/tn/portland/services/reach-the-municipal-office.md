@@ -25,7 +25,7 @@ The municipal directory lists **100 South Russell Street, Portland, TN 37148** a
 
 The municipality reports these services in its utility listing: **Garbage - Solid Waste/Brush, Gas, Sewer, Stormwater, Water**. Give the service address and ask whether the municipal system serves that location, how to start service and where to report a problem. [Municipal utilities listing](https://www.mtas.tennessee.edu/directories/cities/portland)
 
-For construction at this address, check the municipal permit office’s project instructions. [Municipal building permits](https://www.cityofportlandtn.gov/157/Building-Codes)
+For construction, use the Building Codes page to open the city’s GovWell permit portal. [Municipal building permits](https://www.cityofportlandtn.gov/157/Building-Codes)
 
 For a county assessment or recorded deed, use the county where the land sits. The municipality extends into Sumner, Robertson. [Sumner County records](../../sumner-county/services/find-a-property-map.md) · [Robertson County records](../../robertson-county/services/find-a-property-map.md)
 
@@ -35,5 +35,5 @@ The Census place-by-county table lists Portland in Sumner, Robertson. The 2026 C
 
 - **Open Records Request**. Find the instructions for requesting an existing municipal record. [Open Records Request](https://www.cityofportlandtn.gov/286/Open-Records-Request)
 - **Property Tax**. Use the city’s property tax page to look up billing or payment information. [Property Tax](https://www.cityofportlandtn.gov/177/Property-Tax)
-- **Utility Bill Calculator**. Use the city calculator to estimate the permit fee for your project. [Utility Bill Calculator](https://www.cityofportlandtn.gov/384/Utility-Bill-Calculator)
+- **Utility Bill Calculator**. Estimate your utility bill. For a construction permit, start with [Building Codes](https://www.cityofportlandtn.gov/157/Building-Codes). [Utility Bill Calculator](https://www.cityofportlandtn.gov/384/Utility-Bill-Calculator)
 - **Connect or Disconnect Utility Services**. Check the requirements for starting service at your address. [Connect or Disconnect Utility Services](https://www.cityofportlandtn.gov/567/Existing-Utility-Service-Request)

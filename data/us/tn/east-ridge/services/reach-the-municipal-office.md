@@ -4,7 +4,6 @@ summary: "Find the municipal office, check who serves a street address and get t
 audiences: [everyone]
 keywords: ["city hall", "town hall", "municipal services", "utility service", "address", "permits"]
 sources:
-  - "https://eastridgetn.govqa.us/WEBAPP/_rs/%28S%28yby4gx2mstfhwslswibha2uu%29%29/supporthome.aspx"
   - "https://www.eastridgetn.gov/sanitation.html"
   - "https://www.eastridgetn.gov/city_clerk.html"
   - "https://www.eastridgetn.gov/building_codes.html"
@@ -27,4 +26,4 @@ For a county assessment or recorded deed, use the county where the land sits. [H
 - **Building & Codes**. Check which permits or inspections apply to your project before starting work. [Building & Codes](https://www.eastridgetn.gov/building_codes.html)
 - **City Clerk**. Use the municipal office contact information to ask where a city record is kept. [City Clerk](https://www.eastridgetn.gov/city_clerk.html)
 - **Sanitation**. Check the collection or disposal instructions for the material you have. [Sanitation](https://www.eastridgetn.gov/sanitation.html)
-- **Open Records requests**. Find the instructions for requesting an existing municipal record. [Open Records requests](https://eastridgetn.govqa.us/WEBAPP/_rs/%28S%28yby4gx2mstfhwslswibha2uu%29%29/supporthome.aspx)
+- For an open records request, follow the [City Clerk’s link to GovQA](https://www.eastridgetn.gov/city_clerk.html).
