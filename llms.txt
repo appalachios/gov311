@@ -473,8 +473,10 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Follow an Anderson County Commission resolution](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/follow-a-commission-measure.md): Compare the regular and consent agenda packets with the recorded motion and the County Clerk’s official minutes.
   - source-checked · Checked by codex on 2026-11-22.
-- [Check or update voter registration in Anderson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/register-to-vote.md): Use the Election Commission’s registration instructions and contact the office about a move or name change.
-  - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Anderson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Anderson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check your voter registration and polling place in Anderson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/register-to-vote.md): Check your voter registration, find where to vote and reach the Anderson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Request an Anderson County government record](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/request-county-records.md): Use the county records coordinator’s form and address for an existing record.
   - source-checked · Checked by codex on 2026-11-22.
 - [Find an Anderson County waste or recycling drop-off](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/anderson-county/services/use-a-convenience-center.md): Check the materials accepted and operating hours for each convenience center before driving.
@@ -671,8 +673,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Bedford County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bedford-county/services/find-a-property-map.md): Search Bedford County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Bedford County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bedford-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Bedford County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Bedford County Commission proposal](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bedford-county/services/follow-a-local-law.md): Find county meeting papers, sign up to speak and check the vote on the specific resolution you care about.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Bedford County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bedford-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Bedford County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Beersheba Springs (us/tn/beersheba-springs)
 
@@ -766,10 +772,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Benton County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton-county/services/find-a-property-map.md): Search Benton County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Benton County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Benton County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Benton County Commission resolution](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton-county/services/follow-a-county-vote.md): Read the proposed resolution, speak at the Citizens Forum and check the vote with the county clerk.
   - source-checked · Checked by codex on 2026-11-22.
 - [Get a deed or plat in Benton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton-county/services/request-a-recorded-deed.md): Use the parcel record to identify the land and ask the register for the recorded document.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get vehicle tags, a marriage license or county commission records](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton-county/services/use-the-county-clerk.md): Start with the Benton County Clerk for a title, registration, license or the official county legislative record.
   - source-checked · Checked by codex on 2026-11-22.
 
@@ -842,8 +850,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Bledsoe County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bledsoe-county/services/find-a-property-map.md): Search Bledsoe County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Bledsoe County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bledsoe-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Bledsoe County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Bledsoe County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bledsoe-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Bledsoe County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bledsoe-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Bledsoe County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Blount County, Tennessee (us/tn/blount-county)
 
@@ -856,8 +868,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Blount County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/blount-county/services/find-a-property-map.md): Search Blount County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Blount County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/blount-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Blount County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Blount County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/blount-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Blount County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/blount-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Blount County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Bluff City (us/tn/bluff-city)
 
@@ -926,8 +942,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Bradley County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bradley-county/services/find-a-property-map.md): Search Bradley County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Bradley County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bradley-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Bradley County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Bradley County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bradley-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Bradley County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/bradley-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Bradley County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Brentwood (us/tn/brentwood)
 
@@ -1097,11 +1117,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Campbell County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470016 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Campbell County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Campbell County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/find-a-property-map.md): Search Campbell County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Campbell County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Campbell County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Campbell County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Campbell County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/campbell-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Campbell County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Cannon County, Tennessee (us/tn/cannon-county)
 
@@ -1114,8 +1138,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Cannon County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cannon-county/services/find-a-property-map.md): Search Cannon County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Cannon County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cannon-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Cannon County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Cannon County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cannon-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Cannon County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cannon-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Cannon County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Carroll County, Tennessee (us/tn/carroll-county)
 
@@ -1128,8 +1156,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Carroll County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carroll-county/services/find-a-property-map.md): Search Carroll County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Carroll County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carroll-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Carroll County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Carroll County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carroll-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Carroll County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carroll-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Carroll County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Carter County, Tennessee (us/tn/carter-county)
 
@@ -1139,11 +1171,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Carter County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470024 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Carter County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Carter County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/find-a-property-map.md): Search Carter County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Carter County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Carter County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Carter County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Carter County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/carter-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Carter County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Carthage (us/tn/carthage)
 
@@ -1307,8 +1343,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Cheatham County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cheatham-county/services/find-a-property-map.md): Search Cheatham County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Cheatham County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cheatham-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Cheatham County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Cheatham County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cheatham-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Cheatham County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cheatham-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Cheatham County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Chester County, Tennessee (us/tn/chester-county)
 
@@ -1321,8 +1361,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Chester County parcel map, assessment or tax bill](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chester-county/services/find-a-property-map.md): Open the assessor’s Citizen Access Portal for parcel maps, property cards and sales. The trustee, election commission and school district offer separate lookups for bills, commissioners and school zones.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Chester County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chester-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Chester County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Chester County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chester-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Chester County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chester-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Chester County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Church Hill (us/tn/church-hill)
 
@@ -1349,8 +1393,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Claiborne County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/claiborne-county/services/find-a-property-map.md): Search Claiborne County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Claiborne County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/claiborne-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Claiborne County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Claiborne County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/claiborne-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Claiborne County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/claiborne-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Claiborne County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Clarksburg (us/tn/clarksburg)
 
@@ -1391,8 +1439,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Clay County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/clay-county/services/find-a-property-map.md): Search Clay County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Clay County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/clay-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Clay County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Clay County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/clay-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Clay County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/clay-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Clay County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Cleveland (us/tn/cleveland)
 
@@ -1458,11 +1510,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Cocke County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470033 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Cocke County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Cocke County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/find-a-property-map.md): Search Cocke County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Cocke County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Cocke County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Cocke County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Cocke County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cocke-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Cocke County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Coffee County, Tennessee (us/tn/coffee-county)
 
@@ -1475,8 +1531,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Coffee County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/coffee-county/services/find-a-property-map.md): Search Coffee County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Coffee County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/coffee-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Coffee County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Coffee County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/coffee-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Coffee County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/coffee-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Coffee County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Collegedale (us/tn/collegedale)
 
@@ -1673,8 +1733,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Crockett County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/crockett-county/services/find-a-property-map.md): Search Crockett County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Crockett County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/crockett-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Crockett County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Crockett County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/crockett-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Crockett County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/crockett-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Crockett County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Cross Plains (us/tn/cross-plains)
 
@@ -1743,8 +1807,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Cumberland County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cumberland-county/services/find-a-property-map.md): Search Cumberland County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Cumberland County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cumberland-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Cumberland County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Cumberland County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cumberland-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Cumberland County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/cumberland-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Cumberland County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Cumberland Gap (us/tn/cumberland-gap)
 
@@ -1813,8 +1881,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Decatur County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/decatur-county/services/find-a-property-map.md): Search Decatur County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Decatur County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/decatur-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Decatur County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Decatur County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/decatur-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Decatur County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/decatur-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Decatur County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Decaturville (us/tn/decaturville)
 
@@ -1855,8 +1927,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the DeKalb County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dekalb-county/services/find-a-property-map.md): Search DeKalb County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your DeKalb County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dekalb-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the DeKalb County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a DeKalb County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dekalb-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in DeKalb County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dekalb-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the DeKalb County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Dickson (us/tn/dickson)
 
@@ -1883,8 +1959,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Dickson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dickson-county/services/find-a-property-map.md): Search Dickson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Dickson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dickson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Dickson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Dickson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dickson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Dickson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dickson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Dickson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Dover (us/tn/dover)
 
@@ -2007,8 +2087,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Dyer County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyer-county/services/find-a-property-map.md): Search Dyer County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Dyer County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyer-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Dyer County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Dyer County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyer-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Dyer County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyer-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Dyer County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Dyersburg (us/tn/dyersburg)
 
@@ -2258,8 +2342,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Fayette County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fayette-county/services/find-a-property-map.md): Search Fayette County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Fayette County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fayette-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Fayette County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Fayette County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fayette-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Fayette County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fayette-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Fayette County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Fayetteville (us/tn/fayetteville)
 
@@ -2286,8 +2374,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Fentress County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fentress-county/services/find-a-property-map.md): Search Fentress County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Fentress County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fentress-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Fentress County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Fentress County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fentress-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Fentress County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/fentress-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Fentress County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Finger (us/tn/finger)
 
@@ -2342,8 +2434,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Franklin County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/franklin-county/services/find-a-property-map.md): Search Franklin County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Franklin County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/franklin-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Franklin County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Franklin County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/franklin-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Franklin County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/franklin-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Franklin County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Friendship (us/tn/friendship)
 
@@ -2515,8 +2611,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Gibson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/gibson-county/services/find-a-property-map.md): Search Gibson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Gibson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/gibson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Gibson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Gibson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/gibson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Gibson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/gibson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Gibson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Giles County, Tennessee (us/tn/giles-county)
 
@@ -2529,8 +2629,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Giles County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/giles-county/services/find-a-property-map.md): Search Giles County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Giles County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/giles-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Giles County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Giles County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/giles-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Giles County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/giles-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Giles County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Gilt Edge (us/tn/gilt-edge)
 
@@ -2601,8 +2705,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Grainger County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grainger-county/services/find-a-property-map.md): Search Grainger County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Grainger County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grainger-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Grainger County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Grainger County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grainger-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Grainger County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grainger-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Grainger County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Grand Junction (us/tn/grand-junction)
 
@@ -2673,8 +2781,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Greene County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/greene-county/services/find-a-property-map.md): Search Greene County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Greene County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/greene-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Greene County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Greene County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/greene-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Greene County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/greene-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Greene County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Greeneville (us/tn/greeneville)
 
@@ -2729,8 +2841,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Grundy County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grundy-county/services/find-a-property-map.md): Search Grundy County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Grundy County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grundy-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Grundy County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Grundy County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grundy-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Grundy County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/grundy-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Grundy County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Guys (us/tn/guys)
 
@@ -2771,8 +2887,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Hamblen County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamblen-county/services/find-a-property-map.md): Search Hamblen County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hamblen County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamblen-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hamblen County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hamblen County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamblen-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hamblen County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamblen-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hamblen County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Hamilton County, Tennessee (us/tn/hamilton-county)
 
@@ -2782,13 +2902,17 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Hamilton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470071 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Hamilton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Hamilton County parcel in GISMO](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/find-a-property-map.md): Use GISMO for a parcel map or commission district. The assessor lists the property’s value, the trustee has the county tax bill and Hamilton County Schools has an address lookup for school assignments.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find a Hamilton County zoning case and submit a comment](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/find-a-zoning-case-and-comment.md): Locate the parcel, choose the correct planning office and track the public hearing to the deciding body.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hamilton County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hamilton County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hamilton County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hamilton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hamilton County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Speak before a Hamilton County Commission vote](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hamilton-county/services/speak-at-a-county-commission-vote.md): Choose the voting meeting, match the resolution number and find the motion in the minutes.
   - source-checked · Checked by codex on 2026-11-22.
 
@@ -2803,8 +2927,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Hancock County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hancock-county/services/find-a-property-map.md): Search Hancock County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hancock County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hancock-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hancock County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hancock County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hancock-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hancock County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hancock-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hancock County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Hardeman County, Tennessee (us/tn/hardeman-county)
 
@@ -2817,8 +2945,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Hardeman County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardeman-county/services/find-a-property-map.md): Search Hardeman County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hardeman County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardeman-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hardeman County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hardeman County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardeman-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hardeman County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardeman-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hardeman County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Hardin County, Tennessee (us/tn/hardin-county)
 
@@ -2831,8 +2963,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Hardin County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardin-county/services/find-a-property-map.md): Search Hardin County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hardin County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardin-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hardin County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hardin County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardin-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hardin County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hardin-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hardin County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Harriman (us/tn/harriman)
 
@@ -2875,8 +3011,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Hawkins County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hawkins-county/services/find-a-property-map.md): Search Hawkins County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Hawkins County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hawkins-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hawkins County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hawkins County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hawkins-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hawkins County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hawkins-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hawkins County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Haywood County, Tennessee (us/tn/haywood-county)
 
@@ -2889,8 +3029,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Haywood County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/haywood-county/services/find-a-property-map.md): Search Haywood County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Haywood County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/haywood-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Haywood County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Haywood County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/haywood-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Haywood County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/haywood-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Haywood County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Henderson (us/tn/henderson)
 
@@ -2917,8 +3061,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Henderson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henderson-county/services/find-a-property-map.md): Search Henderson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Henderson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henderson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Henderson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Henderson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henderson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Henderson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henderson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Henderson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Hendersonville (us/tn/hendersonville)
 
@@ -2973,8 +3121,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Henry County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henry-county/services/find-a-property-map.md): Search Henry County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Henry County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henry-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Henry County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Henry County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henry-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Henry County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/henry-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Henry County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Hickman County, Tennessee (us/tn/hickman-county)
 
@@ -2987,8 +3139,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Hickman County parcel map, tax record or zoning district](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickman-county/services/find-a-property-map.md): Use the assessor’s parcel map for the land and its assessment. The county has a separate zoning map, and Hickman County Schools publishes its attendance map.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Hickman County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickman-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Hickman County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Hickman County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickman-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Hickman County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickman-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Hickman County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Hickory Valley (us/tn/hickory-valley)
 
@@ -3072,8 +3228,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Houston County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/houston-county/services/find-a-property-map.md): Search Houston County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Houston County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/houston-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Houston County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Houston County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/houston-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Houston County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/houston-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Houston County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Humboldt (us/tn/humboldt)
 
@@ -3100,8 +3260,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Humphreys County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/humphreys-county/services/find-a-property-map.md): Search Humphreys County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Humphreys County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/humphreys-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Humphreys County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Humphreys County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/humphreys-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Humphreys County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/humphreys-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Humphreys County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Huntingdon (us/tn/huntingdon)
 
@@ -3184,8 +3348,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Jackson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jackson-county/services/find-a-property-map.md): Search Jackson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Jackson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jackson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Jackson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Jackson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jackson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Jackson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jackson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Jackson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Jamestown (us/tn/jamestown)
 
@@ -3240,8 +3408,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Jefferson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jefferson-county/services/find-a-property-map.md): Search Jefferson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Jefferson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jefferson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Jefferson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Jefferson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jefferson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Jefferson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/jefferson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Jefferson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Jellico (us/tn/jellico)
 
@@ -3284,8 +3456,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Johnson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/johnson-county/services/find-a-property-map.md): Search Johnson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Johnson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/johnson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Johnson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Johnson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/johnson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Johnson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/johnson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Johnson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Jonesborough (us/tn/jonesborough)
 
@@ -3411,7 +3587,7 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Get a Knox County business license or renew a minimal activity license](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/get-a-business-license.md): Use the county clerk for the local license and Tennessee Revenue for a standard business tax return. Check whether the location also needs city registration.
   - source-checked · Checked by codex on 2026-11-21.
 - [Get a recorded deed, plat or easement for a Knox County parcel](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/get-a-deed.md): Ask the Register of Deeds for recorded copies and use the county parcel lookup if all you have is a street address.
-  - source-checked · Checked by codex on 2026-11-21.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get a Knox County Public Library card](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/get-a-library-card.md): Knox County residents and property owners qualify for a free card. Bring the application and address documents to a library branch.
   - source-checked · Checked by codex on 2026-11-21.
 - [Get a marriage license, book a courthouse wedding or request a copy](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/get-a-marriage-license.md): Start a license application online and finish with the county clerk. A ceremony is a separate appointment at the Old Courthouse.
@@ -3432,8 +3608,8 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-21.
 - [Title a vehicle or renew your tags in Knox County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/title-and-register-a-vehicle.md): Check the county clerk’s title checklist for how you acquired the vehicle. Renewal, transfer of ownership and a change of address have different filing steps.
   - source-checked · Checked by codex on 2026-11-21.
-- [Find your Knox County ballot, polling place and election results](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/vote-in-knox-county.md): Use your residence address to identify your Election Day location. Check the election-specific notice for early voting and the county archive for certified results.
-  - source-checked · Checked by codex on 2026-11-21.
+- [Find your Knox County ballot, polling place and election results](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/services/vote-in-knox-county.md): Check your voter registration, find where to vote and reach the Knox County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Choose a Knox County Clerk branch for tags, licenses or copies](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/contacts/county-clerk.md): Check which transactions the branch accepts before you travel. Driver license renewals and passport applications are available at selected offices.
   - source-checked · Checked by codex on 2026-11-21.
 - [Contact the Knox County Commission](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/knox-county/contacts/county-commission.md): Find your district commissioner, the two at-large commissioners, meeting notices and the office that can send you a proposal.
@@ -3574,8 +3750,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Lake County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lake-county/services/find-a-property-map.md): Search Lake County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Lake County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lake-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Lake County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Lake County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lake-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Lake County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lake-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Lake County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Lakeland (us/tn/lakeland)
 
@@ -3622,8 +3802,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Lauderdale County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lauderdale-county/services/find-a-property-map.md): Search Lauderdale County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Lauderdale County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lauderdale-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Lauderdale County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Lauderdale County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lauderdale-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Lauderdale County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lauderdale-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Lauderdale County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Lawrence County, Tennessee (us/tn/lawrence-county)
 
@@ -3636,8 +3820,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Lawrence County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lawrence-county/services/find-a-property-map.md): Search Lawrence County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Lawrence County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lawrence-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Lawrence County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Lawrence County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lawrence-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Lawrence County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lawrence-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Lawrence County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Lawrenceburg (us/tn/lawrenceburg)
 
@@ -3689,11 +3877,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Lewis County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470103 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Lewis County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Lewis County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/find-a-property-map.md): Search Lewis County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Lewis County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Lewis County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Lewis County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Lewis County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lewis-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Lewis County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Lewisburg (us/tn/lewisburg)
 
@@ -3748,8 +3940,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Lincoln County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lincoln-county/services/find-a-property-map.md): Search Lincoln County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Lincoln County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lincoln-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Lincoln County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Lincoln County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lincoln-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Lincoln County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/lincoln-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Lincoln County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Linden (us/tn/linden)
 
@@ -3849,7 +4045,9 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Find the Loudon County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/loudon-county/services/find-a-property-map.md): Search Loudon County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the deed, assessment or tax bill for a Loudon County parcel](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/loudon-county/services/find-property-records.md): Use Loudon County land records when the parcel lies on its side of the Knox County line. Part of Farragut falls in Loudon County.
-  - source-checked · Checked by codex on 2026-11-21.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find your Loudon County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/loudon-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Loudon County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Loudon County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/loudon-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
 
@@ -3906,8 +4104,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Macon County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/macon-county/services/find-a-property-map.md): Search Macon County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Macon County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/macon-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Macon County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Macon County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/macon-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Macon County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/macon-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Macon County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Madison County, Tennessee (us/tn/madison-county)
 
@@ -3917,11 +4119,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Madison County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470112 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Madison County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Madison County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/find-a-property-map.md): Search Madison County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Madison County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Madison County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Madison County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Madison County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/madison-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Madison County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Madisonville (us/tn/madisonville)
 
@@ -3962,8 +4168,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Marion County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marion-county/services/find-a-property-map.md): Search Marion County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Marion County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marion-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Marion County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Marion County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marion-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Marion County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marion-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Marion County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Marshall County, Tennessee (us/tn/marshall-county)
 
@@ -3976,8 +4186,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Marshall County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marshall-county/services/find-a-property-map.md): Search Marshall County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Marshall County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marshall-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Marshall County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Marshall County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marshall-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Marshall County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/marshall-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Marshall County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Martin (us/tn/martin)
 
@@ -4046,8 +4260,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Maury County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/maury-county/services/find-a-property-map.md): Search Maury County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Maury County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/maury-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Maury County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Maury County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/maury-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Maury County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/maury-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Maury County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Maynardville (us/tn/maynardville)
 
@@ -4119,8 +4337,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the McMinn County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcminn-county/services/find-a-property-map.md): Search McMinn County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your McMinn County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcminn-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the McMinn County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a McMinn County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcminn-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in McMinn County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcminn-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the McMinn County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of McMinnville (us/tn/mcminnville)
 
@@ -4144,11 +4366,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in McNairy County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470127 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in McNairy County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the McNairy County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/find-a-property-map.md): Search McNairy County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your McNairy County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the McNairy County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a McNairy County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in McNairy County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mcnairy-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the McNairy County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Medina (us/tn/medina)
 
@@ -4189,8 +4415,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Meigs County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/meigs-county/services/find-a-property-map.md): Search Meigs County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Meigs County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/meigs-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Meigs County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Meigs County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/meigs-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Meigs County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/meigs-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Meigs County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Memphis (us/tn/memphis)
 
@@ -4342,8 +4572,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Monroe County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/monroe-county/services/find-a-property-map.md): Search Monroe County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Monroe County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/monroe-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Monroe County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Monroe County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/monroe-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Monroe County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/monroe-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Monroe County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Monteagle (us/tn/monteagle)
 
@@ -4386,8 +4620,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Montgomery County parcel in Stratum](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/montgomery-county/services/find-a-property-map.md): Find parcel boundaries, aerial photos and local districts in Stratum. Look up the assessment, county and Clarksville tax bills, elected representatives or a student’s school.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Montgomery County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/montgomery-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Montgomery County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Montgomery County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/montgomery-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Montgomery County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/montgomery-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Montgomery County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Lynchburg/Moore County, Tennessee (us/tn/moore-county)
 
@@ -4400,8 +4638,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Moore County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/find-a-property-map.md): Search Moore County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Moore County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Moore County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Moore County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Moore County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Moore County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Contact Lynchburg for local services](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/reach-the-municipal-office.md): Find the municipal office, check who serves a street address and get to the county property records for land in Lynchburg.
   - source-checked · Checked by codex on 2026-11-22.
 - [Request Metro records in Lynchburg and Moore County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/moore-county/services/request-municipal-records.md): Find the records coordinator through the Metro office in Lynchburg and Moore County and ask to inspect a document or get a copy.
@@ -4420,8 +4662,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Morgan County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/morgan-county/services/find-a-property-map.md): Search Morgan County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Morgan County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/morgan-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Morgan County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Morgan County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/morgan-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Morgan County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/morgan-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Morgan County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Morrison (us/tn/morrison)
 
@@ -4574,8 +4820,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Davidson County parcel in Nashville Parcel Viewer](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/find-a-property-map.md): Look up a parcel’s owner, assessment history, zoning and permits. Use the parcel or address to check a Metro tax bill, find a council member or look up a school.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Davidson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Davidson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Davidson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Davidson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Davidson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Contact Nashville for local services](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/reach-the-municipal-office.md): Find the municipal office, check who serves a street address and get to the county property records for land in Nashville.
   - source-checked · Checked by codex on 2026-11-22.
 - [Request Metro records in Nashville and Davidson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/nashville/services/request-municipal-records.md): The Metro Clerk coordinates requests for many departments. Check the posted records first. If you need the request form, identify which department has the file and check whether it takes requests separately.
@@ -4817,11 +5067,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Obion County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470361 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Obion County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Obion County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/find-a-property-map.md): Search Obion County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Obion County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Obion County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Obion County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Obion County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/obion-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Obion County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Oliver Springs (us/tn/oliver-springs)
 
@@ -4895,8 +5149,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Overton County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/overton-county/services/find-a-property-map.md): Search Overton County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Overton County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/overton-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Overton County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Overton County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/overton-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Overton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/overton-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Overton County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Palmer (us/tn/palmer)
 
@@ -4993,8 +5251,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Perry County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/perry-county/services/find-a-property-map.md): Search Perry County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Perry County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/perry-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Perry County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Perry County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/perry-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Perry County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/perry-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Perry County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Petersburg (us/tn/petersburg)
 
@@ -5037,8 +5299,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Pickett County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pickett-county/services/find-a-property-map.md): Search Pickett County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Pickett County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pickett-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Pickett County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Pickett County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pickett-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Pickett County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pickett-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Pickett County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Pigeon Forge (us/tn/pigeon-forge)
 
@@ -5151,7 +5417,7 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Find the right office in Polk County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
   - source-checked · Checked by codex on 2026-11-22.
 - [Get a recorded deed or plat in Polk County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/find-a-deed.md): The Register of Deeds in Benton keeps the recorded documents for land throughout the county, including its cities.
-  - source-checked · Checked by codex on 2026-11-21.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Polk County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/find-a-property-map.md): Search Polk County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
 - [Follow a Polk County resolution from the agenda to the vote](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/follow-a-county-resolution.md): Find the next agenda, ask to speak, read the proposed resolution, and check the minutes for amendments and the vote.
@@ -5174,8 +5440,8 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-21.
 - [Take household trash to a Polk County convenience center](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/take-trash-to-a-convenience-center.md): Find the nearest county drop-off, check its hours and get the right authorization if your vehicle has out-of-county plates.
   - source-checked · Checked by codex on 2026-11-21.
-- [Find your Polk County polling place, sample ballot or election result](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/vote-in-polk-county.md): Use the county election office for registration changes, precincts, local ballot notices and results in Benton, Copperhill, Ducktown and unincorporated Polk County.
-  - source-checked · Checked by codex on 2026-11-21.
+- [Find your Polk County polling place, sample ballot or election result](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/services/vote-in-polk-county.md): Check your voter registration, find where to vote and reach the Polk County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Reach the Polk County Clerk in Benton or Copperhill](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/contacts/county-clerk.md): Get vehicle tags and titles, marriage licenses and business license information, or request a County Commission record.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find the Polk County office that handles your question](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/polk-county/contacts/county-offices.md): Start here for county business. Benton, Copperhill and Ducktown also have city offices, and several county services have a second location in the Copper Basin.
@@ -5264,8 +5530,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Putnam County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/putnam-county/services/find-a-property-map.md): Search Putnam County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Putnam County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/putnam-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Putnam County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Putnam County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/putnam-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Putnam County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/putnam-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Putnam County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Ramer (us/tn/ramer)
 
@@ -5322,8 +5592,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Rhea County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rhea-county/services/find-a-property-map.md): Search Rhea County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Rhea County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rhea-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Rhea County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Rhea County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rhea-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Rhea County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rhea-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Rhea County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Ridgely (us/tn/ridgely)
 
@@ -5410,8 +5684,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Roane County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/roane-county/services/find-a-property-map.md): Search Roane County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Roane County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/roane-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Roane County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Roane County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/roane-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Roane County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/roane-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Roane County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Robertson County, Tennessee (us/tn/robertson-county)
 
@@ -5424,8 +5702,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Robertson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/robertson-county/services/find-a-property-map.md): Search Robertson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Robertson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/robertson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Robertson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Robertson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/robertson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Robertson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/robertson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Robertson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Rockford (us/tn/rockford)
 
@@ -5526,8 +5808,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Rutherford County parcel on the County Map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rutherford-county/services/find-a-property-map.md): Look up parcels, city limits and commission districts. Use the assessor for property values, the trustee for tax bills and the school system for attendance zones.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Rutherford County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rutherford-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Rutherford County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Rutherford County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rutherford-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Rutherford County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/rutherford-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Rutherford County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Rutledge (us/tn/rutledge)
 
@@ -5621,11 +5907,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Scott County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470341 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Scott County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Scott County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/find-a-property-map.md): Search Scott County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Scott County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Scott County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Scott County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Scott County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/scott-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Scott County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Scotts Hill (us/tn/scotts-hill)
 
@@ -5668,8 +5958,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Sequatchie County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sequatchie-county/services/find-a-property-map.md): Search Sequatchie County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Sequatchie County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sequatchie-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Sequatchie County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Sequatchie County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sequatchie-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Sequatchie County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sequatchie-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Sequatchie County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Sevier County, Tennessee (us/tn/sevier-county)
 
@@ -5682,8 +5976,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Sevier County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sevier-county/services/find-a-property-map.md): Search Sevier County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Sevier County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sevier-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Sevier County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Sevier County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sevier-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Sevier County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sevier-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Sevier County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Sevierville (us/tn/sevierville)
 
@@ -5721,13 +6019,17 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Shelby County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470214 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Shelby County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Shelby County parcel map, deed or tax record](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/find-a-property-map.md): Search the Register of Deeds map for a parcel, its sale history, appraisal and tax links. Use your home address to look up a commissioner or school assignment.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Shelby County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Shelby County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Shelby County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
 - [Follow a Shelby County ordinance through three readings](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/follow-three-ordinance-readings.md): Find the proposal, compare all three readings and verify the effective date after the county mayor acts.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Shelby County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Shelby County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the right first stop for a Shelby County residential building permit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/shelby-county/services/identify-residential-permit-approvals.md): Use the site address to identify which city approvals the joint construction office needs before it issues a permit.
   - source-checked · Checked by codex on 2026-11-22.
 
@@ -5803,8 +6105,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Smith County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/smith-county/services/find-a-property-map.md): Search Smith County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Smith County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/smith-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Smith County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Smith County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/smith-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Smith County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/smith-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Smith County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Smithville (us/tn/smithville)
 
@@ -6045,8 +6351,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Stewart County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/stewart-county/services/find-a-property-map.md): Search Stewart County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Stewart County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/stewart-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Stewart County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Stewart County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/stewart-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Stewart County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/stewart-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Stewart County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Sullivan County, Tennessee (us/tn/sullivan-county)
 
@@ -6059,8 +6369,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Sullivan County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sullivan-county/services/find-a-property-map.md): Search Sullivan County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Sullivan County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sullivan-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Sullivan County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Sullivan County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sullivan-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Sullivan County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sullivan-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Sullivan County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Sumner County, Tennessee (us/tn/sumner-county)
 
@@ -6073,8 +6387,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Sumner County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sumner-county/services/find-a-property-map.md): Search Sumner County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Sumner County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sumner-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Sumner County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Sumner County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sumner-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Sumner County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/sumner-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Sumner County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Sunbright (us/tn/sunbright)
 
@@ -6203,8 +6521,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Tipton County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/tipton-county/services/find-a-property-map.md): Search Tipton County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Tipton County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/tipton-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Tipton County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Tipton County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/tipton-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Tipton County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/tipton-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Tipton County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Tiptonville (us/tn/tiptonville)
 
@@ -6317,8 +6639,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Trousdale County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/find-a-property-map.md): Search Trousdale County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Trousdale County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Trousdale County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Trousdale County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Trousdale County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Trousdale County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Contact Hartsville for local services](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/reach-the-municipal-office.md): Find the municipal office, check who serves a street address and get to the county property records for land in Hartsville.
   - source-checked · Checked by codex on 2026-11-22.
 - [Request Metro records in Hartsville and Trousdale County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/trousdale-county/services/request-municipal-records.md): Find the records coordinator through the Metro office in Hartsville and Trousdale County and ask to inspect a document or get a copy.
@@ -6395,8 +6721,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Unicoi County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/unicoi-county/services/find-a-property-map.md): Search Unicoi County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Unicoi County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/unicoi-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Unicoi County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Unicoi County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/unicoi-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Unicoi County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/unicoi-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Unicoi County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Union City (us/tn/union-city)
 
@@ -6423,8 +6753,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Union County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/union-county/services/find-a-property-map.md): Search Union County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Union County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/union-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Union County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Union County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/union-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Union County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/union-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Union County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Van Buren County, Tennessee (us/tn/van-buren-county)
 
@@ -6437,8 +6771,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Van Buren County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/van-buren-county/services/find-a-property-map.md): Search Van Buren County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Van Buren County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/van-buren-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Van Buren County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Van Buren County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/van-buren-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Van Buren County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/van-buren-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Van Buren County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## Town of Vanleer (us/tn/vanleer)
 
@@ -6510,8 +6848,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Warren County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/warren-county/services/find-a-property-map.md): Search Warren County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Warren County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/warren-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Warren County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Warren County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/warren-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Warren County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/warren-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Warren County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Wartburg (us/tn/wartburg)
 
@@ -6554,8 +6896,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Washington County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/washington-county/services/find-a-property-map.md): Search Washington County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Washington County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/washington-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Washington County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Washington County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/washington-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Washington County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/washington-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Washington County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Watauga (us/tn/watauga)
 
@@ -6612,8 +6958,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Wayne County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wayne-county/services/find-a-property-map.md): Search Wayne County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Wayne County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wayne-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Wayne County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Wayne County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wayne-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Wayne County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wayne-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Wayne County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Waynesboro (us/tn/waynesboro)
 
@@ -6640,8 +6990,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the Weakley County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/weakley-county/services/find-a-property-map.md): Search Weakley County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Weakley County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/weakley-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Weakley County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Weakley County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/weakley-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Weakley County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/weakley-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Weakley County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Westmoreland (us/tn/westmoreland)
 
@@ -6682,8 +7036,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find the White County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-county/services/find-a-property-map.md): Search White County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your White County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the White County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a White County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in White County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the White County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of White House (us/tn/white-house)
 
@@ -6757,8 +7115,12 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Williamson County parcel and its tax, voting and school districts](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/williamson-county/services/find-a-property-map.md): Open the county parcel map, look up the assessment or tax bill and find the elected officials and school district serving an address.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find your Williamson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/williamson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Williamson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Williamson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/williamson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Williamson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/williamson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Williamson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Williston (us/tn/williston)
 
@@ -6782,11 +7144,15 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Check a flood map and ask about permits in Wilson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470207 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the right office in Wilson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/choose-a-county-office.md): Find county offices for deeds, vehicle records, elections and property questions, and check municipal boundaries for local services.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Wilson County property map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/find-a-property-map.md): Search Wilson County parcels by address, owner or parcel ID, check the assessment, and find the offices for tax bills, representation and school enrollment.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find your Wilson County polling place and sample ballot](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/find-your-polling-place.md): Check your voter registration, find where to vote and reach the Wilson County Election Commission.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a Wilson County governing body decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/follow-county-business.md): Find the regular meeting agenda, the source of the county’s authority and the record of what the governing body voted to adopt.
   - source-checked · Checked by codex on 2026-11-22.
+- [Get a copy of a recorded deed in Wilson County](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/wilson-county/services/get-a-deed.md): Use the owner’s name or a deed book and page to ask the Wilson County Register of Deeds for a copy.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## City of Winchester (us/tn/winchester)
 

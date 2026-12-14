@@ -10,7 +10,7 @@ sources:
   - "https://www.ctas.tennessee.edu/county/scott"
   - "https://comptroller.tn.gov/office-functions/pa/gisredistricting/municipal-boundaries.html"
   - "https://tnecd.com/?force_download=129209"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: source-checked
 ---
@@ -19,7 +19,7 @@ For county records or services, start with the office responsible for the record
 
 - **County Clerk.** For vehicle titles, registration and marriage licenses, call **(423) 663-2588**.
 
-- **Register of Deeds.** For recorded deeds, plats and easements, call **(423) 663-2417**.
+- **Register of Deeds.** For recorded deeds, plats and easements, call **(423) 663-3075**. [Get a deed](get-a-deed.md) · [Office contact](https://scottcounty.com/government/register-of-deeds/)
 
 - **Assessor of Property.** For property descriptions and assessments, call **(423) 663-2420**.
 

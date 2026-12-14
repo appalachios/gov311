@@ -4,13 +4,14 @@ summary: "Find county offices for deeds, vehicle records, elections and property
 audiences: [everyone]
 keywords: ["county office", "deed", "vehicle title", "property tax", "voter registration", "marriage license"]
 sources:
+  - https://www.wilsoncountytn.gov/m/directory
   - "https://www.wilsoncountytn.gov/202/Veterans-Services"
   - "https://www.wilsoncountytn.gov/m/faq?cat=15#question-82"
   - "https://www.wilsoncountytn.gov/191/Convenience-Centers"
   - "https://www.ctas.tennessee.edu/county/wilson"
   - "https://comptroller.tn.gov/office-functions/pa/gisredistricting/municipal-boundaries.html"
   - "https://tnecd.com/?force_download=129209"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: source-checked
 ---
@@ -19,7 +20,7 @@ For county records or services, start with the office responsible for the record
 
 - **County Clerk.** For vehicle titles, registration and marriage licenses, call **(615) 444-0314**.
 
-- **Register of Deeds.** For recorded deeds, plats and easements, call **(615) 804-9227**.
+- **Register of Deeds.** For recorded deeds, plats and easements, call **615-443-2611**. [Get a deed](get-a-deed.md) · [Office contact](https://www.wilsoncountytn.gov/m/directory)
 
 - **Assessor of Property.** For property descriptions and assessments, call **(615) 444-8661**.
 
