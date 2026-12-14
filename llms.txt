@@ -119,9 +119,15 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Apply for a Tennessee Arts Commission grant](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-arts-grant.md): The Tennessee Arts Commission publishes grant programs for artists and organizations. Each program has its own guidelines and application schedule.
   - source-checked · Checked by codex on 2026-11-21.
+- [Apply for child support services in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-child-support-services.md): Find the office that serves your county, request a paper application or apply through One DHS. Families First cases go to the local office automatically.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Apply for Families First cash assistance in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-families-first.md): Families First is Tennessee’s Temporary Assistance for Needy Families program. The Department of Human Services takes the application, interviews your household, and helps you prepare a plan before approval.
   - source-checked · Checked by codex on 2026-11-21.
 - [Apply for help paying a Tennessee heating or cooling bill](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-home-energy-assistance.md): Use the Tennessee Housing Development Agency’s LIHEAP application and find the local agency that serves your county if you need help with the forms.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Ask TennCare about long-term care at home or in a facility](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-long-term-support.md): The first call depends on your coverage and the type of support you need. Find the right Tennessee office for CHOICES or Employment and Community First CHOICES.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check property tax relief and tax freezes in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-property-tax-relief.md): Start with the office collecting each bill. Tennessee offers state property tax relief, and participating cities and counties administer a separate tax freeze.
   - source-checked · Checked by codex on 2026-12-13.
 - [Apply for Tennessee SNAP food benefits](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-snap.md): The Tennessee Department of Human Services takes food assistance applications online, by mail, and at county offices. It screens some households for faster help based on need.
   - source-checked · Checked by codex on 2026-11-21.
@@ -131,11 +137,17 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Apply for TennCare health coverage](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-tenncare.md): Use TennCare Connect to apply for Tennessee Medicaid, check an application, or read a letter about your coverage. You can also apply by phone.
   - source-checked · Checked by codex on 2026-11-21.
+- [Get help finding or keeping a job with a disability in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-vocational-rehabilitation.md): Tennessee’s Vocational Rehabilitation program helps people with disabilities prepare for work, find jobs and advance in a career. Start with an intake appointment.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find Tennessee state contracts open for bids](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/bid-on-state-contracts.md): Use the Central Procurement Office’s supplier pages to find bid opportunities, check an event’s submission instructions, and register for a state contract award.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find state and federal grants to reuse a Tennessee brownfield](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-brownfield-grants.md): If possible contamination is holding up reuse of a site, check who can apply, which stage of work the grant covers and what to request from Tennessee before filing with EPA.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Check health insurance options if you’re losing TennCare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-coverage-after-tenncare.md): Use the notice from TennCare to check for other state coverage, an appeal or an application through the federal Health Insurance Marketplace.
   - source-checked · Checked by codex on 2026-12-13.
 - [Check disaster unemployment assistance for a Tennessee job loss](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-disaster-unemployment.md): Start with a state unemployment claim after a disaster. If federal help opens for your county, return to Jobs4TN to check the separate disaster application.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Look up a Tennessee water system or report a water quality concern](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-drinking-water.md): Find public water system records, obtain an annual water quality report and reach the right office about a current problem.
   - source-checked · Checked by codex on 2026-12-13.
 - [Start historic preservation review for a federally supported project](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-federal-historic-review.md): Ask the federal agency about Section 106, map the area the work could affect and find Tennessee’s e106 submission instructions.
   - source-checked · Checked by codex on 2026-12-13.
@@ -157,6 +169,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Find the Memphis Immigration Court and check hearing instructions](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/contact-memphis-immigration-court.md): If your notice names the Memphis Immigration Court, check the hearing location, the filing window and how to reach the court.
   - source-checked · Checked by codex on 2026-12-13.
+- [Find your Tennessee 911 district and check the address it receives](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/contact-your-911-district.md): For a routine location check, use the local 911 center’s non-emergency number to arrange a test. The state map lists district contacts.
+  - source-checked · Checked by codex on 2026-12-13.
 - [File a complaint about a Tennessee community or technical college](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-a-college-complaint.md): The Tennessee Board of Regents has a complaint process for its community colleges and Colleges of Applied Technology. Where you file depends on the school and the kind of concern.
   - source-checked · Checked by codex on 2026-11-21.
 - [Ask Tennessee Consumer Affairs for help with a business dispute](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-consumer-complaint.md): If you cannot resolve a purchase or service dispute with a business, the Attorney General's Division of Consumer Affairs can ask the business to respond and help both sides reach an agreement.
@@ -171,22 +185,36 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [File a complaint about your Tennessee insurance policy](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-insurance-complaint.md): Consumer Insurance Services reviews complaints about insurers and agents, including disputed claims. The Department of Commerce and Insurance directs some kinds of coverage to a different office.
   - source-checked · Checked by codex on 2026-11-21.
-- [Find the right office for a Tennessee utility complaint](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-utility-complaint.md): The route for a billing or service complaint depends on who regulates your utility. Start with the provider’s name as it appears on the bill.
-  - source-checked · Checked by codex on 2026-11-21.
+- [Ask Tennessee to investigate a special education complaint](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-special-education-complaint.md): Use the state complaint process if you believe a school violated special education requirements. Send the signed complaint to the state and the agency serving the student at the same time.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find the right office for a Tennessee utility complaint](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-utility-complaint.md): Check who operates your utility before disputing a bill or a service decision. A question to the state and a formal complaint about a local utility have different steps.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Tennessee county health department and clinic](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-county-health-department.md): Find the clinic for your county, call about the service you need and check whether another location handles appointments for it.
   - source-checked · Checked by codex on 2026-11-22.
+- [Find the development district for a Tennessee community project](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-development-district.md): Look up the regional office that helps local governments plan and fund projects. Use the project’s county to reach the right district.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a Tennessee government or school audit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-government-audit.md): Look up a state or local audit, check for corrections and find the separate federal audit of an organization that spent federal awards.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the Tennessee board that licenses a profession](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-licensing-board.md): Look up the agency for a profession, find application and renewal instructions, or check an individual’s license. Tennessee has a separate lookup for health care professionals.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find the property map for a Tennessee county](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-property-map.md): Search the Tennessee Property Viewer for parcels in 86 counties. For the other nine, it links to local sites, including KGIS for Knox County.
   - source-checked · Checked by codex on 2026-11-22.
 - [Find who handles a Tennessee residential building permit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-residential-permit-office.md): Check the address and municipality in the State Fire Marshal’s jurisdiction table before applying for a state residential building permit.
   - source-checked · Checked by codex on 2026-11-22.
+- [Ask a Tennessee conservation district about help with farm runoff](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-a-soil-and-water-district.md): Find the soil and water conservation district for the farm’s county. Ask about help paying for work that reduces erosion or keeps pollutants out of streams.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Tennessee court case or the General Sessions clerk](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-court-case.md): Use the county and division on a General Sessions notice to find the local clerk and docket. Use the statewide appellate search for a case in one of Tennessee’s three appellate courts.
   - source-checked · Checked by codex on 2026-11-22.
 - [Find a Tennessee legislative hearing, agenda, or floor vote](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-legislative-hearings.md): Use the committee named in a bill’s history to find its meeting, see which bills are on the agenda, and check what happened after the meeting.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find licensed child care and report a licensing concern in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-licensed-child-care.md): Search by address, provider or county. The state map includes child care homes, centers and school programs, with ratings for providers licensed by Human Services.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Tennessee parole hearing or ask about a decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-parole-hearing.md): The Board of Parole publishes hearing schedules and participation instructions. Families with questions about a person in state prison can ask a parole officer at that facility about the hearing or decision.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find a bus route or book a rural ride in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-public-transit.md): Use the county where you need a pickup to find a provider. Check city routes, reservation times and service areas before relying on a ride.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a public school or school district in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/find-your-school-district.md): Look up the office that handles enrollment for your child’s address and grade. The same area can have county, city and special school systems.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Follow a municipal zoning amendment in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/follow-a-municipal-zoning-amendment.md): Find the hearing notice, compare the proposed zoning text or parcel map with the planning commission version, and check the council’s final action.
   - source-checked · Checked by codex on 2026-11-22.
 - [Form a Tennessee limited liability company](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/form-tennessee-llc.md): File articles of organization with the Secretary of State to create a new Tennessee LLC. The state provides an online filing system and instructions for filing on paper.
@@ -195,6 +223,10 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Buy or reprint a Tennessee fishing license](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-a-fishing-license.md): Use the Tennessee Wildlife Resources Agency's licensing system to buy a fishing license or print another copy. People who have held a Tennessee fishing license or registered a boat already have an account.
   - source-checked · Checked by codex on 2026-11-21.
+- [Arrange a ride to a TennCare appointment](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-a-ride-through-tenncare.md): Find the transportation service assigned to your TennCare plan. Have the appointment and pickup details ready, and ask how to arrange the return trip.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Order a Tennessee death, marriage or divorce certificate](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-a-vital-record.md): Request a certified copy from Tennessee Vital Records. County health departments can also issue registered Tennessee death certificates.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get a Tennessee alcohol server permit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-alcohol-server-permit.md): The Alcoholic Beverage Commission issues individual permits for people who serve liquor, wine, or high-gravity beer at businesses licensed for on-premises consumption.
   - source-checked · Checked by codex on 2026-11-21.
 - [How a bill becomes law in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/legislative-process.md): Follow a general bill through committee, the House and Senate, and the governor. Learn when to look for a public chapter and where to check its effective date.
@@ -205,12 +237,16 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Make a WIC appointment in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/make-a-wic-appointment.md): A local WIC clinic takes applications for food and nutrition support during pregnancy, after birth, and for infants and young children. The Tennessee Department of Health lists clinics by county.
   - source-checked · Checked by codex on 2026-11-21.
+- [Take a school complaint to the right office in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/raise-a-school-concern.md): Find out when to contact the principal, school district or local board. A complaint about special education services has a separate state process.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Read a Tennessee caption bill and find the amendments that passed](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/read-a-caption-bill.md): A Tennessee bill can keep its number and title while an amendment replaces its contents. Use the House and Senate action histories to trace the change from the filed bill to the final act.
   - source-checked · Checked by codex on 2026-11-21.
 - [Read a Tennessee public chapter and find the law it changed](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/read-a-public-chapter.md): Follow the code references in an enacted bill, identify which words changed, and check when each provision applies. A driver licensing law shows how to read the instructions.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find Tennessee’s state budget and agency spending proposals](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/read-the-state-budget.md): Find the governor’s recommended budget, look up a department’s proposed funding, and trace what the General Assembly approved.
   - source-checked · Checked by codex on 2026-11-21.
+- [Refer a child to the Tennessee Early Intervention System](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/refer-a-child-for-early-intervention.md): Families concerned about an infant’s or young child’s development can request a referral by phone, online or through MyTN.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Register a charity before you ask for donations in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/register-charity.md): How a charitable organization registers with the Tennessee Secretary of State to solicit contributions and renews each year, and where the state publishes the fees, the renewal deadline, and who must register.
   - source-checked · Checked by codex on 2026-11-21.
 - [Register for Tennessee business tax](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/register-for-business-tax.md): The Department of Revenue takes state business tax registrations through TNTAP. Its guidance explains when a county or city clerk issues a separate business license.
@@ -243,6 +279,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-12-13.
 - [Look up Tennessee campaign donations and spending](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/search-campaign-finance.md): The Registry of Election Finance publishes filings from state candidates and political action committees. You can look up financial reports, contributions, and expenditures.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find the agenda and sign up to speak at a Tennessee public meeting](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/speak-at-a-public-meeting.md): Check the notice for speaker instructions and the agenda for what the board plans to discuss. Tennessee distinguishes state and local boards when defining public comment topics.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Start a federal wildlife review for a Tennessee project](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/start-federal-wildlife-review.md): Map the full area a project may affect and get the official species list for the federal agency reviewing the work.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find and track pending bills in the Tennessee General Assembly](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/track-a-bill.md): Search the current or a past General Assembly, find both bill numbers, and read the latest action in each chamber. Use My Bills to follow proposals through the session.
@@ -255,6 +293,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Arrange a visit to someone in a Tennessee state prison](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/visit-someone-in-state-prison.md): Send the visitor application to the prison where the person is housed. Once approved, arrange a visit using that prison’s scheduling instructions.
   - source-checked · Checked by codex on 2026-11-21.
+- [Tennessee Adult Protective Services](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/adult-protective-services.md): Report suspected abuse, neglect or financial exploitation of an adult who cannot protect themselves because of a physical or mental limitation.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find your Area Agency on Aging and Disability in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/aging-and-disability-assistance.md): The Department of Disability and Aging connects older adults, people with disabilities and family caregivers with regional offices. Staff can help you find local support, including meals.
   - source-checked · Checked by codex on 2026-11-21.
 - [Tennessee Secretary of State, Division of Charitable Solicitations](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/charities-division.md): The state office that registers charitable organizations that ask the public for donations in Tennessee.
