@@ -43,6 +43,8 @@ Find the person's city below, or start with the county if they live outside city
   - source-checked · Checked by codex on 2026-12-13.
 - [File an employment discrimination charge with the EEOC](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/file-an-employment-discrimination-charge.md): Check the filing deadline and the steps between an initial inquiry and a signed charge of workplace discrimination.
   - source-checked · Checked by codex on 2026-12-13.
+- [Find a federal assistance program and check whether applications are open](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-a-federal-assistance-program.md): Use SAM.gov to identify a federal grant, loan or cooperative agreement. Check the program’s application route and look for current grant opportunities.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a federal court case or bankruptcy filing](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-a-federal-court-case.md): Use the nationwide case index if you do not know the court. Ask the clerk about older files and courthouse access.
   - source-checked · Checked by codex on 2026-12-13.
 - [Trace a retirement plan from a former employer or union](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-a-lost-retirement-plan.md): Find the administrator of an old workplace retirement plan. If the plan ended, check whether the Pension Benefit Guaranty Corporation holds an unclaimed benefit.
@@ -52,7 +54,7 @@ Find the person's city below, or start with the county if they live outside city
 - [Ask USPS to search for missing mail or a lost package](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-missing-mail.md): Check tracking, submit a Missing Mail search and see whether a separate refund or insurance claim applies.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the county for a US street address](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-the-county-for-an-address.md): Use the Census Geocoder to identify the county for a matched address, then check local boundaries if the parcel is near a city or county line.
-  - source-checked · Checked by codex on 2026-11-22.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Check whether a federal bill changed the law](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/follow-a-federal-bill.md): Compare bill versions with the enacted text, then check the U.S. Code for newer changes to the section that affects you.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find a proposed federal rule and submit a comment](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/follow-a-federal-rule.md): Use the agency’s docket number to find the proposal and comment instructions. Check later publications for the final text and effective date.
@@ -90,6 +92,8 @@ Find the person's city below, or start with the county if they live outside city
 - [Find out when and how to sign up for Medicare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/sign-up-for-medicare.md): Check whether Medicare enrollment is automatic for you and whether to apply for Parts A and B together or add Part B later.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find federal grants and contracts affecting a place](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/track-federal-awards.md): Search for the location of the work separately from the recipient’s business address. Follow the award ID to transactions and subawards.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find the federal agency that handles a service](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/contacts/federal-agency-directory.md): Look up a federal department, regional office or program. Call USAGov for help if you have a question but no agency name.
   - source-checked · Checked by codex on 2026-12-13.
 - [Call 211 for local help with food, housing, and bills](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/211.md): Dial 211 or search by ZIP code to reach the local service that can refer you to a shelter, food program or help with bills.
   - source-checked · Checked by codex on 2026-12-13.
@@ -229,6 +233,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-12-13.
 - [Get a Tennessee alcohol server permit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-alcohol-server-permit.md): The Alcoholic Beverage Commission issues individual permits for people who serve liquor, wine, or high-gravity beer at businesses licensed for on-premises consumption.
   - source-checked · Checked by codex on 2026-11-21.
+- [Ask a Tennessee congressional office for help with a federal agency](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/get-help-with-a-federal-case.md): Find your representative or one of Tennessee’s U.S. senators and check the privacy release needed to ask about an individual case.
+  - source-checked · Checked by codex on 2026-12-13.
 - [How a bill becomes law in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/legislative-process.md): Follow a general bill through committee, the House and Senate, and the governor. Learn when to look for a public chapter and where to check its effective date.
   - source-checked · Checked by codex on 2026-11-21.
 - [Look up a Tennessee water permit and check EPA records](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/look-up-a-water-permit.md): Match the facility, permit number and reporting period before comparing state permit data with federal compliance records.
@@ -318,7 +324,7 @@ Parent guide sections, nearest first: United States federal government (us/_fede
 - [Report a food safety problem at a Tennessee grocery store](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/retail-food-safety.md): The Tennessee Department of Agriculture handles food safety complaints about grocery stores and convenience stores. Restaurant complaints go to the health department.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find the right Tennessee government office](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/state-government-directory.md): Use Tennessee’s directory to reach a state department, contact a legislator, or find the city or county office that handles a local service.
-  - source-checked · Checked by codex on 2026-11-21.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a Tennessee veterans service officer for help with a claim](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/contacts/veterans-service-offices.md): The Tennessee Department of Veterans Services lists state field offices and county service officers. You can make an appointment for help filing a veterans benefits claim.
   - source-checked · Checked by codex on 2026-11-21.
 - [Where to find Tennessee's landlord and tenant law](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/codes/renter-protections.md): Find the 17 counties covered by Tennessee’s Uniform Residential Landlord and Tenant Act, where to read the law on repairs and eviction, and how to reach free legal help.
