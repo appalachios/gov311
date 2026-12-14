@@ -120,7 +120,11 @@ When a municipality spans counties, set its `parent` to the shared state and lis
    npm run check
    ```
 
-   `npm run build` updates `llms.txt`, the index that web-only AI tools read. `npm run check` confirms that every entry follows the format.
+   `npm run build` updates `llms.txt` and the [coverage report](COVERAGE.md). Commit both files if they change. `npm run check` confirms that the entries follow the format and that both files are current.
+
+   To preview the dashboard, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory _site` after building, then open [localhost:8000](http://127.0.0.1:8000). GitHub Pages publishes the generated site after checks pass on `main`.
+
+   The [subject rules](scripts/coverage-subjects.js) assign one subject per guide. Check the report when you add a new topic. If the guide lands under Other or the wrong subject, update the rules and add a test in `test/coverage-subjects.test.js`. The county map uses [Census boundaries](scripts/refresh-tn-geometry.py) and the repository’s county links. A city that spans counties appears in each confirmed county on the map. The report counts each guide once.
 5. Open a pull request. A maintainer for that place reviews it.
 
 If you change a skill under `skills/`, run `python3 scripts/package-skill.py` and include the updated ZIP for that skill. Run `python3 scripts/package-skill.py --check` to verify all downloads.

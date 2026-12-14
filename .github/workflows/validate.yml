@@ -18,7 +18,30 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Validate guides, the index, trust levels and jurisdiction routing
+      - name: Validate guides, the index, coverage, trust levels and jurisdiction routing
         run: npm run check
       - name: Check the downloadable skills
         run: python3 scripts/package-skill.py --check
+      - name: Package the coverage dashboard
+        if: github.event_name == 'push' && github.repository == 'appalachios/gov311'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  publish:
+    if: github.event_name == 'push' && github.repository == 'appalachios/gov311'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - name: Publish coverage to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

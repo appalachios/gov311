@@ -9,8 +9,8 @@
   "bin": { "gov311-mcp": "mcp-server/server.js" },
   "scripts": {
     "validate": "node scripts/validate.js",
-    "build": "node scripts/build-index.js",
-    "check": "node scripts/validate.js && node scripts/build-index.js --check && node --test",
+    "build": "node scripts/build-index.js && node scripts/build-coverage.js",
+    "check": "node scripts/validate.js && node scripts/build-index.js --check && node scripts/build-coverage.js --check && node --check dashboard/app.js && node --test",
     "mcp": "node mcp-server/server.js"
   },
   "dependencies": {

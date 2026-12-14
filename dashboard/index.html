@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See which governments, services and subjects Gov311 covers. Review sources and find guides that need more evidence.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Coverage dashboard · Gov311</title>
+  <link rel="icon" href="gov311-mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to directory</a>
+  <header><div class="wrap line">
+    <a class="brand" href="./" aria-label="Gov311 dashboard home">
+      <img src="gov311-mark.svg" width="34" height="34" alt=""><img src="gov311-wordmark.svg" width="101" height="26" alt="Gov311">
+    </a>
+    <nav>
+      <button id="how" type="button">How to read this</button>
+      <a href="https://github.com/appalachios/gov311" class="github">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.6 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.2 3.1.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.3.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></svg>
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <div class="line introduction">
+      <h1>Coverage dashboard</h1>
+      <div id="latest"></div>
+    </div>
+    <div id="loading" role="status">Loading coverage…</div>
+    <noscript>JavaScript is required for filters. <a href="https://github.com/appalachios/gov311/blob/main/COVERAGE.md">Read the full report on GitHub</a>.</noscript>
+    <div id="dashboard" hidden>
+      <section id="totals" aria-label="Coverage totals"></section>
+      <div class="overview">
+        <section class="card map">
+          <div class="line">
+            <div><h2>Tennessee</h2><p id="extent"></p></div>
+            <div id="modes" role="group" aria-label="Map metric">
+              <button aria-pressed="true" data-mode="guides">Local guides</button>
+              <button aria-pressed="false" data-mode="drafts">Drafts</button>
+            </div>
+          </div>
+          <div class="atlas">
+            <svg id="map" role="img" aria-label="Tennessee county areas. The county menu in the directory provides the same selection."></svg>
+            <div id="tooltip" hidden></div>
+          </div>
+          <div class="line map-foot"><span id="hint">Select a county to explore its guides</span><div id="legend"></div></div>
+        </section>
+        <section class="card subjects">
+          <div class="line"><h2>Guides by subject</h2><button id="more"></button></div>
+          <div id="chart"></div>
+        </section>
+      </div>
+      <section id="explore" aria-label="Coverage directory" tabindex="-1" class="card">
+        <div class="line tabs">
+          <div id="views" role="group" aria-label="Directory view"></div>
+          <button id="csv" class="link">Export CSV <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></button>
+        </div>
+        <div id="filters">
+          <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="Search directory"></label>
+          <select id="level" aria-label="Government level"></select>
+          <select id="county" aria-label="County area"></select>
+          <select id="subject" aria-label="Subject"></select>
+          <label class="gap" hidden><input type="checkbox" id="missing"> Without this subject</label>
+          <select id="type" aria-label="Guide type"></select>
+          <select id="trust" aria-label="Trust level"></select>
+          <label class="due"><input type="checkbox" id="due"> Recheck due</label>
+        </div>
+        <div class="line results">
+          <span id="count" role="status"></span>
+          <button class="link" id="reset">Clear filters</button>
+        </div>
+        <label class="mobile-sort">Sort by <select id="order"></select></label>
+        <div class="table"><table aria-label="Directory results"><thead></thead><tbody></tbody></table></div>
+        <div id="empty" hidden>No matches. Try a different search or clear the filters.</div>
+        <div id="pages">
+          <button id="prev" class="outline">← Previous</button><span id="page"></span><button id="next" class="outline">Next →</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog aria-labelledby="dialog-title">
+    <div class="line"><h2 id="dialog-title"></h2><button aria-label="Close" id="close">×</button></div>
+    <div id="detail"></div>
+  </dialog>
+  <footer class="wrap line">
+    <div><strong>Gov311</strong> is an independent volunteer project.</div>
+    <div><a href="https://github.com/appalachios/gov311/blob/main/COVERAGE.md">GitHub report</a> · <a href="https://github.com/appalachios/gov311/blob/main/CONTRIBUTING.md">Contribute</a> · <a id="census" href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">Census boundaries</a></div>
+  </footer>
+</body>
+</html>

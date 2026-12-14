@@ -4,6 +4,8 @@ Gov311 is a plugin for AI assistants such as Claude and ChatGPT. It teaches the 
 
 Many cities have a 311 phone line for questions about local services. Gov311 does that job in a chat. It covers Tennessee state government, all 95 counties, all 345 cities and towns, and some federal services. Volunteers run Gov311. No government agency does.
 
+[Explore coverage](https://appalachios.github.io/gov311/) by county, government or subject. The [GitHub report](COVERAGE.md) lists the guides by government and shows which questions still need a source or a decision.
+
 ## What you can ask
 
 - "There's a pothole on my road just outside Benton. Does the city, the county, or the state fix it?"
@@ -129,6 +131,7 @@ If you know how something works in your town, add it or fix what we got wrong. [
 | [`mcp-server`](mcp-server) | A local MCP server with four tools: `find_jurisdiction`, `list_jurisdictions`, `search`, and `get_entry` |
 | [`data`](data) | The reference notes, one folder for each government, in the format set by [`data/_schema`](data/_schema) |
 | [`llms.txt`](llms.txt) | An index of the notes for tools that can only read the web |
+| [`dashboard`](dashboard) | The interactive coverage map, directory and review queue |
 | [`scripts`](scripts) | The checks that run on every change |
 
 The skills use the MCP server when it is present and the public index when it is not. To run the server, install [Node.js](https://nodejs.org) 20 or later, clone this repository, and run `npm ci`. Then add this entry to your client's MCP settings with the full path to your copy.
