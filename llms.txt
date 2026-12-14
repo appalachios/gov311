@@ -7,14 +7,72 @@ Find the person's city below, or start with the county if they live outside city
 ## United States federal government (us/_federal)
 
 - [About this government](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/jurisdiction.yaml): website, main contact, and parent government
-- [Get your organization ready to apply for a federal grant](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-federal-grant.md): Before an organization can apply for a federal grant on Grants.gov, it must register in SAM.gov and set up a Grants.gov account. Registration is free and is not instant, so start early.
-  - draft · Research by claude-code on 2026-11-21.
+- [Ask Social Security to review a benefits decision](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/appeal-a-social-security-decision.md): Use your decision letter to find the right appeal step and choose the disability or non-medical request if Social Security directs you to reconsideration.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Apply for a federal job through USAJOBS](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-a-federal-job.md): Filter openings by location and agency, attach your records in USAJOBS and finish the application with the hiring agency.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Register an organization and apply for a federal grant on Grants.gov](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-federal-grant.md): Check your organization’s SAM.gov registration, give the right person permission to submit, and track the application after it leaves Grants.gov.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Complete the FAFSA and check that everyone signed](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-federal-student-aid.md): File the Free Application for Federal Student Aid for the school year you’ll attend. Find out what to do if your section is complete and the form is still pending.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check your address and apply for FEMA disaster assistance](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-fema-disaster-assistance.md): Look up the damaged address, see what help is available for your household and check the status of your FEMA application.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a local Head Start program and apply](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-head-start.md): Use the federal locator to find Head Start or Early Head Start. The local program checks eligibility, provides the forms and manages its waiting list.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Apply for Social Security disability benefits or SSI](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-social-security-disability.md): Check whether to apply for disability insurance, Supplemental Security Income or both. A child’s SSI application has a separate step after you start online.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Apply for Social Security retirement benefits](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-social-security-retirement.md): Check when Social Security will take your application for the month you want benefits to start, then apply online or by phone.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Ask Social Security about survivor benefits after a death](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-social-security-survivor-benefits.md): Call to check monthly survivor benefits based on a family member’s earnings and ask separately about the one-time death payment.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Apply for VA health care](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-va-health-care.md): Use VA Form 10-10EZ to apply for health benefits online, by mail or at a VA medical center or clinic.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check a USCIS application, petition or visa case](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/check-immigration-application-status.md): Use the receipt number on a USCIS notice to check a petition or application. For a State Department visa application, use the separate visa status tool.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check an immigration court hearing or appeal](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/check-immigration-court-case.md): Use the Justice Department’s automated system to check your immigration court case. Match the result to the court’s hearing notice.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check SBA disaster loans for a home, rental, business or nonprofit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/check-sba-disaster-loans.md): The Small Business Administration offers disaster loans for more than businesses. Look up the declaration for your county and choose the loan for your type of loss.
+  - source-checked · Checked by codex on 2026-12-13.
+- [File and track a VA disability compensation claim](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/file-a-va-disability-claim.md): File a new claim or request an increase, check what evidence the VA needs and follow the claim after you submit it.
+  - source-checked · Checked by codex on 2026-12-13.
+- [File an employment discrimination charge with the EEOC](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/file-an-employment-discrimination-charge.md): Check the filing deadline and the steps between an initial inquiry and a signed charge of workplace discrimination.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a federal contract opportunity on SAM.gov](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-federal-contract-opportunities.md): Search without an account, distinguish a solicitation from an award notice and check the registration needed to bid directly.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find the county for a US street address](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-the-county-for-an-address.md): Use the Census Geocoder to identify the county for a matched address, then check local boundaries if the parcel is near a city or county line.
   - source-checked · Checked by codex on 2026-11-22.
-- [Call 211 for local help with food, housing, and bills](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/211.md): Dial 211 to talk with a person who can connect you to local help with food, housing, utility bills, and other needs. The call is confidential and the line answers 24 hours a day.
-  - draft · Research by claude-code on 2026-11-21.
-- [Find government benefits you may qualify for](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/benefit-finder.md): The USA.gov benefit finder asks a few questions and lists the government benefits you may qualify for, with instructions for applying to each one.
-  - draft · Research by claude-code on 2026-11-21.
+- [Get a federal employer identification number from the IRS](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-an-employer-identification-number.md): Check whether your business or nonprofit needs an EIN and apply directly through the IRS without paying a fee.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Get an IRS transcript for a tax return, payments or wages](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-irs-tax-transcripts.md): Choose the record you need for a mortgage, missing income forms or changes to a federal tax return. Download it or check the mail options.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Get a Social Security proof of income letter](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-social-security-benefit-letter.md): Download a benefit verification letter for a housing application, a loan or another request for proof of your Social Security or SSI status.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Replace a lost Social Security card](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/replace-social-security-card.md): Start a free replacement request online. Social Security mails the card even if you visit an office to finish the request.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Report housing discrimination to HUD](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-housing-discrimination.md): Find the federal intake form and phone number for a discrimination complaint about a home, rental or housing assistance program.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Ask the Labor Department about unpaid wages or overtime](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-unpaid-wages.md): Gather pay and work records and contact the federal Wage and Hour Division about a possible minimum wage or overtime violation.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Look up an IRS notice and find out how to respond](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/respond-to-irs-notice.md): Find the letter number, check whether the IRS needs a reply and locate an appointment or help with a dispute.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find out when and how to sign up for Medicare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/sign-up-for-medicare.md): Check whether Medicare enrollment is automatic for you and whether to apply for Parts A and B together or add Part B later.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Call 211 for local help with food, housing, and bills](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/211.md): Dial 211 or search by ZIP code to reach the local service that can refer you to a shelter, food program or help with bills.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find government benefits you may qualify for](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/benefit-finder.md): Choose the kinds of help you need in the USA.gov benefit finder. Each result explains where to apply for that program.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a community health center with fees based on income](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-a-community-health-center.md): Search for primary or dental care near you, including care for people without health insurance. Ask the center how it sets the fee.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a Low Income Taxpayer Clinic for an IRS dispute](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-a-taxpayer-clinic.md): Check the income guidelines and find a clinic that may help you resolve a federal tax dispute or understand your taxpayer rights.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a local legal aid office for a civil dispute](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-civil-legal-aid.md): Search by address for a legal aid organization. Ask whether the office handles your problem and whether you qualify for help.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a food pantry or emergency food help](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-emergency-food.md): Call the National Hunger Hotline or use your ZIP code to find a nearby food pantry.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find free help preparing a tax return](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-free-tax-preparation.md): Check which volunteer tax sites near you can prepare your return and what to bring to the appointment.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find legal help for an immigration court case](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/find-immigration-court-legal-help.md): Find organizations, lawyers and referral services that offer free immigration court help. Check whether a representative can appear before the court.
+  - source-checked · Checked by codex on 2026-12-13.
 
 ## State of Tennessee (us/tn/_state)
 
@@ -29,6 +87,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Apply for Families First cash assistance in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-families-first.md): Families First is Tennessee’s Temporary Assistance for Needy Families program. The Department of Human Services takes the application, interviews your household, and helps you prepare a plan before approval.
   - source-checked · Checked by codex on 2026-11-21.
+- [Apply for help paying a Tennessee heating or cooling bill](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-home-energy-assistance.md): Use the Tennessee Housing Development Agency’s LIHEAP application and find the local agency that serves your county if you need help with the forms.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Apply for Tennessee SNAP food benefits](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-snap.md): The Tennessee Department of Human Services takes food assistance applications online, by mail, and at county offices. It screens some households for faster help based on need.
   - source-checked · Checked by codex on 2026-11-21.
 - [Apply for Tennessee Promise and other state college aid](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/apply-for-state-college-aid.md): The Tennessee Higher Education Commission's student portal takes applications for Tennessee Promise and other state aid. Each program lists its own forms and deadlines.
@@ -39,12 +99,18 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Find Tennessee state contracts open for bids](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/bid-on-state-contracts.md): Use the Central Procurement Office’s supplier pages to find bid opportunities, check an event’s submission instructions, and register for a state contract award.
   - source-checked · Checked by codex on 2026-11-21.
+- [Check health insurance options if you’re losing TennCare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-coverage-after-tenncare.md): Use the notice from TennCare to check for other state coverage, an appeal or an application through the federal Health Insurance Marketplace.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find out how many readings a Tennessee ordinance needs](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-municipal-ordinance-readings.md): Check the city charter, the board’s adopted rules and the law for the proposal before deciding whether the next vote can be final.
   - source-checked · Checked by codex on 2026-11-22.
+- [Check USDA home repair loans and grants for a rural Tennessee home](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-usda-home-repair-help.md): Use the home’s address to check the rural area map, compare the loan and grant rules and find the USDA office that takes applications.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get help paying for child care in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/child-care-payment-assistance.md): The Department of Human Services explains which child care payment programs take applications or referrals and how to respond to a Smart Steps waitlist invitation.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find and claim unclaimed money in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/claim-unclaimed-property.md): Search the Tennessee Department of Treasury's records for money a business has turned over to the state, such as an old paycheck or bank balance. Searching and filing a claim are free.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find the Memphis Immigration Court and check hearing instructions](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/contact-memphis-immigration-court.md): If your notice names the Memphis Immigration Court, check the hearing location, the filing window and how to reach the court.
+  - source-checked · Checked by codex on 2026-12-13.
 - [File a complaint about a Tennessee community or technical college](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-a-college-complaint.md): The Tennessee Board of Regents has a complaint process for its community colleges and Colleges of Applied Technology. Where you file depends on the school and the kind of concern.
   - source-checked · Checked by codex on 2026-11-21.
 - [Ask Tennessee Consumer Affairs for help with a business dispute](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/file-consumer-complaint.md): If you cannot resolve a purchase or service dispute with a business, the Attorney General's Division of Consumer Affairs can ask the business to respond and help both sides reach an agreement.
@@ -123,6 +189,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Ask FEMA to review a Tennessee flood map](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/review-a-flood-map.md): Check the effective map and local records before you choose a federal map amendment or revision.
   - source-checked · Checked by codex on 2026-12-13.
+- [Make an appointment with the Nashville VA Regional Benefit Office](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/schedule-a-va-benefits-appointment.md): The federal VA office serves veterans and families virtually or in person in Brentwood. Ask about a claim, pension, education benefit or VA home loan.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Look up Tennessee campaign donations and spending](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/search-campaign-finance.md): The Registry of Election Finance publishes filings from state candidates and political action committees. You can look up financial reports, contributions, and expenditures.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find and track pending bills in the Tennessee General Assembly](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/track-a-bill.md): Search the current or a past General Assembly, find both bill numbers, and read the latest action in each chamber. Use My Bills to follow proposals through the session.
@@ -171,12 +239,18 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Find outpatient mental health care through Tennessee’s Behavioral Health Safety Net](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/behavioral-health-safety-net.md): Adults looking for help paying for outpatient mental health care can ask a participating provider about Tennessee’s Behavioral Health Safety Net. Services include therapy and psychiatric medication management.
   - source-checked · Checked by codex on 2026-11-21.
+- [Get help from the Small Business Administration in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/contact-tennessee-sba.md): The SBA district office serves the whole state. Schedule a call or a Nashville appointment about financing, contracting certifications or disaster recovery.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find shelter and recovery help after a Tennessee disaster](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/disaster-recovery.md): The Tennessee Emergency Management Authority lists shelters and directs people to help with housing, cleanup, and other needs after a disaster. Available programs depend on the event and location.
   - source-checked · Checked by codex on 2026-11-21.
+- [Find a HUD-approved housing counselor in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/find-a-hud-housing-counselor.md): Ask a housing counselor about buying or renting a home, making repairs, dealing with foreclosure or considering a reverse mortgage.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find rental housing or a housing voucher office in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/find-rental-housing.md): Use Tennessee’s free rental search to look for an apartment. For help paying rent through a Housing Choice Voucher, check the agency that serves the area where you want to live.
   - source-checked · Checked by codex on 2026-11-21.
 - [Ask a lawyer a question online for free (TN Free Legal Answers)](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/free-legal-answers.md): A website where Tennesseans who qualify can post a question about a civil legal problem and get a written answer from a volunteer lawyer at no cost.
   - source-checked · Checked by codex on 2026-11-21.
+- [Get free Medicare counseling in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/get-medicare-counseling.md): TN SHIP helps people with Medicare questions, including how to compare drug coverage or apply for help with Medicare costs. Family members and caregivers can call too.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find Tennessee help with starting a small business](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/help/small-business-startup.md): The Department of Economic and Community Development publishes a startup guide covering registration, permits, financing, and business support.
   - source-checked · Checked by codex on 2026-11-21.
 

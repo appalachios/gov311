@@ -1,50 +1,31 @@
 ---
-title: Get your organization ready to apply for a federal grant
-summary: Before an organization can apply for a federal grant on Grants.gov, it must register in SAM.gov and set up a Grants.gov account. Registration is free and is not instant, so start early.
+title: Register an organization and apply for a federal grant on Grants.gov
+summary: Check your organization’s SAM.gov registration, give the right person permission to submit, and track the application after it leaves Grants.gov.
 audiences: [nonprofits, small-business]
-keywords: [grant, federal grant, grants.gov, SAM, SAM.gov, UEI, unique entity ID, funding, nonprofit funding, register]
+keywords: [grant, federal grant, grants.gov, SAM, SAM.gov, UEI, unique entity ID, funding, nonprofit funding, register, workspace, AOR, EBiz POC]
 cost:
-  description: Free. Grants.gov states that it is free to register.
+  description: Registration is free.
   source: https://www.grants.gov/applicants/applicant-registration
-apply:
-  online: https://sam.gov/entity-registration
-  by_phone: Grants.gov support, 1-800-518-4726
-timeline: Registration is not instant. Grants.gov publishes its current estimate of how long a SAM.gov registration takes to become active, and warns that it can take much longer if information is missing or cannot be verified.
+url: https://www.grants.gov/quick-start-guide/applicants
+phone: 1-800-518-4726
+timeline: Check the SAM.gov processing estimate on the Grants.gov applicant registration page. Missing information can delay activation.
+deadline: Check the closing date and time on the funding opportunity.
 sources:
+  - https://sam.gov/entity-registration
   - https://www.grants.gov/applicants/applicant-registration
-  - https://www.grants.gov/applicants/applicant-registration/organization-registration
   - https://www.grants.gov/quick-start-guide/applicants
   - https://www.grants.gov/support
-last_verified: 2026-11-21
-verified_by: claude-code
-trust: draft
+last_verified: 2026-12-13
+verified_by: codex
+trust: source-checked
 ---
 
-## Who needs this
+If your organization plans to apply directly for a grant, check whether it already has an active [SAM.gov registration](https://sam.gov/entity-registration). You can get a Unique Entity ID (UEI) without completing registration. Having the number alone won’t let you submit an application.
 
-Any organization that plans to apply for a federal grant through Grants.gov, the federal government's website for finding and applying for grants. A nonprofit applying for the first time must finish these steps before it can submit anything.
+1. If the organization needs to register, gather the information on the SAM.gov checklist and choose **Register Entity**. Name the person who will manage access, the Electronic Business Point of Contact (EBiz POC).
+2. Have that person [register on Grants.gov](https://www.grants.gov/applicants/applicant-registration) with the same email address they used in SAM.gov. Add the organization’s profile using its UEI. Give the person who will submit the application an Authorized Organization Representative (AOR) role or a custom role with permission to submit.
+3. In the [Grants.gov applicant guide](https://www.grants.gov/quick-start-guide/applicants), follow **Creating a Workspace**. Search for the opportunity number, check that your organization is eligible and open the opportunity. Choose **Apply** and create a workspace for this application.
+4. Complete the required forms. Under **Forms**, select **Check Application** and fix any errors. **Complete and Notify AOR** tells someone else the forms are ready. The authorized person still needs to select **Sign and Submit** before the deadline.
+5. Save the confirmation and tracking number. Use **Check Application Status** to see whether the agency received your application.
 
-## Before you start
-
-Start well before your first deadline. A SAM.gov registration takes time to become active, even when your organization already has a federal tax ID, and it can take much longer if SAM.gov cannot verify your information. Grants.gov publishes its current estimate on its [organization registration page](https://www.grants.gov/applicants/applicant-registration/organization-registration).
-
-Every step is free.
-
-## Steps
-
-1. **Register your organization in SAM.gov.** SAM.gov is the System for Award Management, the federal government's registry of organizations it does business with. Start at the [SAM.gov entity registration page](https://sam.gov/entity-registration). You sign in with a Login.gov account. During registration, your organization names an Electronic Business Point of Contact (EBiz POC), the person who manages the organization's access.
-2. **Receive your Unique Entity ID (UEI).** SAM.gov assigns this ID during registration. Federal agencies use it to identify your organization.
-3. **Create a Grants.gov account.** The EBiz POC [registers at Grants.gov](https://www.grants.gov/register) with the same email address used in SAM.gov, then adds an organization profile with the UEI.
-4. **Assign roles.** The EBiz POC gives team members the roles they need in Grants.gov, such as the Authorized Organization Representative (AOR), the person allowed to submit an application for the organization.
-5. **Apply in Workspace.** Workspace is the Grants.gov tool where your team fills out and submits the application forms. See the [Workspace overview](https://www.grants.gov/applicants/workspace-overview) and [how to apply for grants](https://www.grants.gov/applicants/grant-applications/how-to-apply-for-grants).
-
-## Common mistakes
-
-- Starting registration the week of the deadline. An organization cannot apply until its SAM.gov registration is active.
-- Letting the SAM.gov registration expire. It must be renewed every year.
-- Using a different email address in Grants.gov than the one the EBiz POC used in SAM.gov.
-
-## Where to get help
-
-- Grants.gov support: 1-800-518-4726 or support@grants.gov. Grants.gov says support is available 24 hours a day, 7 days a week, except federal holidays.
-- SAM.gov questions: the [Federal Service Desk](https://www.fsd.gov/).
+If **Sign and Submit** is missing, check the user’s permissions, the form checks, the registration expiration date and the closing date. [Grants.gov support](https://www.grants.gov/support) can help with technical problems at **1-800-518-4726**. For SAM.gov issues, use the Federal Service Desk link under **Need Help?** in the applicant guide.
