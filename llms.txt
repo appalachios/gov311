@@ -744,7 +744,7 @@ Parent guide sections, nearest first: Polk County, Tennessee (us/tn/polk-county)
 - [Get a permit to build a home in Benton](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton/services/apply-for-a-residential-building-permit.md): Arrange the state residential building permit for a new one- or two-family home inside Benton and check local zoning with the city.
   - source-checked · Checked by codex on 2026-11-21.
 - [Find the date and time of a Benton city board meeting](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton/services/attend-a-city-board-meeting.md): Get the meeting notice and agenda from the city recorder. Published schedules disagree on when the regular board meeting starts.
-  - draft · Research by codex on 2026-11-21.
+  - draft · Research by codex on 2026-12-13.
   - Human review (conflicting evidence). The city charter requires an ordinance to set the regular meeting time. The published code says 7 p.m. and the county and municipal directories say 10 a.m. The Benton city recorder holds the current ordinance and dated meeting notice needed to reconcile the listings.
 - [Check a flood map and ask about permits in Benton](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/benton/services/check-a-flood-map.md): Find the effective flood map, check FEMA community 470148 and reach the local office about permits or an elevation certificate.
   - source-checked · Checked by codex on 2026-12-13.
@@ -975,7 +975,7 @@ Parent guide sections, nearest first: Tipton County, Tennessee (us/tn/tipton-cou
 - [Request municipal records in Brighton](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/brighton/services/request-municipal-records.md): Find the records coordinator through the Town Clerk in Brighton and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Brighton](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/brighton/services/track-a-municipal-ordinance.md): Find the meeting, read the proposed language against the charter and code, and check the minutes and adopted text.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter sets no general reading count. Two readings are documented for Ordinance 20261013. The general local adoption rule still needs the current code or board rules.
 
 ## City of Bristol (us/tn/bristol)
@@ -1074,7 +1074,7 @@ Parent guide sections, nearest first: Pickett County, Tennessee (us/tn/pickett-c
 - [Request municipal records in Byrdstown](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/byrdstown/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Byrdstown and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Byrdstown](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/byrdstown/services/track-a-municipal-ordinance.md): Byrdstown requires three yes votes to pass an ordinance. Check the charter and ask the recorder which meeting will carry the final vote.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter establishes the quorum and voting threshold. UT lists no public municipal code for Byrdstown. The town’s current rules of procedure or an ordinance adopting them are needed to confirm any general local reading requirement.
 
 ## Town of Calhoun (us/tn/calhoun)
@@ -1321,7 +1321,7 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Find Chattanooga’s western annexation records](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chattanooga/services/find-the-annexation-record.md): Read the map adopted for Wauhatchee–Williams Island, check what happened to the Elder Mountain deannexation vote, and identify the records for a parcel on the Marion County line.
   - source-checked · Checked by codex on 2026-11-22.
 - [Contact Chattanooga for local services](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chattanooga/services/reach-the-municipal-office.md): Find the municipal office, check who serves a street address and get to the county property records for land in Chattanooga.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (conflicting evidence). Hamilton County is confirmed. UT lists Marion as well, and the state and federal boundary maps disagree. The Elder Mountain referendum left the affected city territory in place. Voters could qualify through part of a split lot. The legal descriptions and survey establishing which portions on the Marion side are inside the city remain unverified.
 - [Report a missed Chattanooga garbage collection](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/chattanooga/services/report-a-missed-garbage-collection.md): Check the scheduled pickup and cart placement, then open a city service request.
   - source-checked · Checked by codex on 2026-11-22.
@@ -2106,7 +2106,7 @@ Parent guide sections, nearest first: Dyer County, Tennessee (us/tn/dyer-county)
 - [Request municipal records in Dyersburg](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyersburg/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Dyersburg and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Dyersburg](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/dyersburg/services/track-a-municipal-ordinance.md): A majority of the full Dyersburg board must vote for an ordinance. Check the city’s meeting record for the readings and vote on a particular proposal.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). Charter § 7 and Municipal Code § 1-103 establish the voting rule and parliamentary procedure. Neither prescribes a general reading count. A separate board rule requiring multiple readings for ordinary ordinances has not been verified. Ask the recorder for the current rules adopted under § 7.
 
 ## City of Eagleville (us/tn/eagleville)
@@ -2536,8 +2536,8 @@ Parent guide sections, nearest first: Tipton County, Tennessee (us/tn/tipton-cou
   - source-checked · Checked by codex on 2026-11-22.
 - [Request municipal records in Garland](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/garland/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Garland and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
-- [Follow a proposed ordinance in Garland](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/garland/services/track-a-municipal-ordinance.md): Find the meeting, read the proposed language against the charter and code, and check the minutes and adopted text.
-  - draft · Research by codex on 2026-11-22.
+- [Follow a proposed ordinance in Garland](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/garland/services/track-a-municipal-ordinance.md): Find the ordinance book and check the effective date. For an officer’s pay, compare the ordinance with the elected term.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter sets no general reading count. The municipal directory has no public code listing. The current board rules or ordinance book would establish whether the town requires extra readings.
 
 ## Town of Gates (us/tn/gates)
@@ -3158,7 +3158,7 @@ Parent guide sections, nearest first: Hardeman County, Tennessee (us/tn/hardeman
 - [Request municipal records in Hickory Valley](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickory-valley/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Hickory Valley and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Hickory Valley](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/hickory-valley/services/track-a-municipal-ordinance.md): Find the meeting, read the proposed language against the charter and code, and check the minutes and adopted text.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter sets no general reading count. The municipal directory has no public code listing. The current board rules or ordinance book would establish whether the town requires extra readings.
 
 ## City of Hohenwald (us/tn/hohenwald)
@@ -4323,7 +4323,7 @@ Parent guide sections, nearest first: Carroll County, Tennessee (us/tn/carroll-c
 - [Request municipal records in McLemoresville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mclemoresville/services/request-municipal-records.md): Find the records coordinator through the City Recorder in McLemoresville and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in McLemoresville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mclemoresville/services/track-a-municipal-ordinance.md): McLemoresville’s charter sets the meeting schedule. Find the state reading rule and ask the recorder which local rules apply.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The amended charter sets no general reading count. The town’s code of ethics records a roll-call vote without specifying how many readings preceded it. A current standing rule governing readings has not been located.
 
 ## McMinn County, Tennessee (us/tn/mcminn-county)
@@ -4558,7 +4558,7 @@ Parent guide sections, nearest first: Sumner County, Tennessee (us/tn/sumner-cou
 - [Request municipal records in Mitchellville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mitchellville/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Mitchellville and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Mitchellville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/mitchellville/services/track-a-municipal-ordinance.md): Mitchellville’s charter grants ordinance power and leaves the reading count open. Find the state default and ask for the board’s rule.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The amended charter sets no general reading count. A current Mitchellville ordinance or standing rule prescribing additional readings has not been located.
 
 ## Monroe County, Tennessee (us/tn/monroe-county)
@@ -5107,7 +5107,7 @@ Parent guide sections, nearest first: Scott County, Tennessee (us/tn/scott-count
 - [Request municipal records in Oneida](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/oneida/services/request-municipal-records.md): Open the town’s Public Records Request Form and check the copy charges on the same page.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Oneida](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/oneida/services/track-a-municipal-ordinance.md): Find the meeting, read the proposed language against the charter and code, and check the minutes and adopted text.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter sets no general reading count. Title 1 sets no general count either. The code adoption used two readings. Confirm any later standing rule with the recorder.
 
 ## City of Orlinda (us/tn/orlinda)
@@ -5331,8 +5331,8 @@ Parent guide sections, nearest first: Bledsoe County, Tennessee (us/tn/bledsoe-c
   - source-checked · Checked by codex on 2026-11-22.
 - [Request municipal records in Pikeville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pikeville/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Pikeville and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
-- [Follow a proposed ordinance in Pikeville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pikeville/services/track-a-municipal-ordinance.md): Check Pikeville’s posted readings and board journal. The charter sets the required votes, and budget proposals can have several readings.
-  - draft · Research by codex on 2026-11-22.
+- [Follow a proposed ordinance in Pikeville](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/pikeville/services/track-a-municipal-ordinance.md): Check the board journal, the mayor’s veto and any override before treating a vote as final. The general reading count remains unresolved.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter and published code do not state a general reading count. The city’s 2026 agendas identify three readings for a budget amendment. A standing rule governing other ordinances was not located.
 
 ## City of Piperton (us/tn/piperton)
@@ -6091,7 +6091,7 @@ Parent guide sections, nearest first: Dickson County, Tennessee (us/tn/dickson-c
 - [Request municipal records in Slayden](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/slayden/services/request-municipal-records.md): Find the records coordinator through the Town Recorder in Slayden and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Slayden](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/slayden/services/track-a-municipal-ordinance.md): Slayden’s charter identifies who presides at council meetings. The recorder can supply the town’s adopted rules and the vote on a proposal.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The private-act charter, including the 1990 amendments, sets no general reading count. UT lists no public municipal code. The town recorder’s copy of any adopted council rules is needed to determine whether Slayden requires additional readings.
 
 ## Smith County, Tennessee (us/tn/smith-county)
@@ -6804,7 +6804,7 @@ Parent guide sections, nearest first: Warren County, Tennessee (us/tn/warren-cou
 - [Request municipal records in Viola](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/viola/services/request-municipal-records.md): Find the records coordinator through the City Recorder in Viola and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in Viola](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/viola/services/track-a-municipal-ordinance.md): Find the meeting, read the proposed language against the charter and code, and check the minutes and adopted text.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter sets no general reading count. The municipal directory has no public code listing. The current board rules or ordinance book would establish whether the town requires extra readings.
 
 ## Town of Vonore (us/tn/vonore)
@@ -7073,7 +7073,7 @@ Parent guide sections, nearest first: State of Tennessee (us/tn/_state) → Unit
 - [Request municipal records in White Pine](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-pine/services/request-municipal-records.md): Find the records coordinator through the City Recorder in White Pine and ask to inspect a document or get a copy.
   - source-checked · Checked by codex on 2026-12-13.
 - [Follow a proposed ordinance in White Pine](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/white-pine/services/track-a-municipal-ordinance.md): Follow White Pine’s two readings on a documented fireworks amendment and find the rule for a new proposal.
-  - draft · Research by codex on 2026-11-22.
+  - draft · Research by codex on 2026-12-13.
   - Human review (missing evidence). The charter and published code do not specify a general reading count. The April and June 2026 minutes establish two readings for Ordinance 3-26. The recorder’s current standing rule is needed to establish whether two are required for every ordinary ordinance.
 
 ## Town of Whiteville (us/tn/whiteville)

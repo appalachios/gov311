@@ -11,7 +11,7 @@ sources:
   - "https://capitol.tn.gov/Bills/102/Chapter/PR0090.pdf"
   - "https://law.justia.com/cases/tennessee/supreme-court/1968/435-s-w-2d-803-2.html"
   - "https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -26,3 +26,7 @@ Under § 2(c) of Byrdstown’s charter, three voting members must be present, an
 One reading can suffice when the charter is silent and no other law or adopted local rule requires more. UT lists no public municipal code for Byrdstown. Call Town Hall at **(931) 864-6215** and ask the recorder for the board’s current rules on ordinance readings and the minutes for the proposal. [Tennessee Supreme Court decision](https://law.justia.com/cases/tennessee/supreme-court/1968/435-s-w-2d-803-2.html) · [UT guide to ordinance readings](https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances) · [Town contacts](https://www.mtas.tennessee.edu/directories/cities/byrdstown)
 
 After the meeting, use the minutes to identify the motion that actually passed. Ask the recorder or clerk for the adopted ordinance, any amendments and the effective date. A proposal can change during consideration, and a recent ordinance may still be waiting to appear in the code. [Tennessee agenda and minutes requirements](https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html)
+
+## Which record would settle the reading count?
+
+Request the adopted rules of procedure and the ordinance or resolution that put them in force. Check whether the provision addresses readings or only how many members must attend or vote. [Request the municipal records](request-municipal-records.md)

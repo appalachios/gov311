@@ -11,7 +11,7 @@ sources:
   - "https://www.mtas.tennessee.edu/system/files/codes/combined/WhitePine-code.pdf"
   - "https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances"
   - "https://www.mtas.tennessee.edu/city-code/white_pine"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -24,3 +24,7 @@ For a proposed change in White Pine, check the town’s agendas for both introdu
 White Pine’s charter requires the mayor to sign ordinances and the recorder to keep the minutes. It sets no general reading count. Municipal Code § 1-103 adopts Robert’s Rules for matters the charter and code do not cover. Tennessee’s general rule allows one reading when no applicable law or local rule calls for more. For a new ordinance, ask the recorder for the board’s standing rule on readings, the dates it plans to hear the proposal and the text the mayor signed. [Charter §§ 6 and 7](https://www.mtas.tennessee.edu/sites/default/files/private/charters/WHITEPI_CHT.pdf#page=4) · [White Pine code, title 1](https://www.mtas.tennessee.edu/system/files/codes/combined/WhitePine-code.pdf) · [Tennessee ordinance procedure](https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances)
 
 For a change to an existing ordinance, compare the proposed text with the current code section. Ask the recorder for any amendments passed since that edition. [Municipal code](https://www.mtas.tennessee.edu/city-code/white_pine)
+
+## Which record would settle the reading count?
+
+Ask for the rule the board applied to Ordinance 3-26 and the current rule for the proposal you are following. Check whether the same provision covers both subjects. [Request the municipal records](request-municipal-records.md)

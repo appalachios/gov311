@@ -11,7 +11,7 @@ sources:
   - "https://www.mtas.tennessee.edu/directories/cities/viola"
   - "https://www.mtas.tennessee.edu/charter/viola"
   - "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -28,3 +28,7 @@ To follow a proposal in Viola, get the dated meeting notice, agenda, proposed te
 For an older measure, the state archives lists Viola’s minutes from October 1931 through November 1989 on microfilm roll A-8945. [Warren County inventory, printed page 18](https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/warr.pdf)
 
 After the meeting, use the minutes to identify the motion that actually passed. Ask the recorder or clerk for the adopted ordinance, any amendments and the effective date. A proposal can change during consideration, and a recent ordinance may still be waiting to appear in the code. [Tennessee agenda and minutes requirements](https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html)
+
+## Which record would settle the reading count?
+
+Ask for the ordinance book entry or board rule on first and final consideration. Include the name of the proposal so the recorder can also identify any rule particular to its subject. [Request the municipal records](request-municipal-records.md)
