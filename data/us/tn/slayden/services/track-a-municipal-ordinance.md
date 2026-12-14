@@ -10,7 +10,7 @@ sources:
   - "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html"
   - "https://law.justia.com/cases/tennessee/supreme-court/1968/435-s-w-2d-803-2.html"
   - "https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -25,3 +25,7 @@ Private Acts of 1913, chapter 346, as amended by Private Acts of 1990, chapter 1
 One reading can suffice when the charter is silent and no other law or adopted local rule requires more. UT lists no public municipal code for Slayden. Call the town recorder at **(615) 636-3496** for any adopted rule on ordinance readings, the proposed text and the minutes showing the council’s vote. [Tennessee Supreme Court decision](https://law.justia.com/cases/tennessee/supreme-court/1968/435-s-w-2d-803-2.html) · [UT guide to ordinance readings](https://www.mtas.tennessee.edu/reference/procedures-adopting-ordinances) · [Recorder’s contact information](https://www.mtas.tennessee.edu/directories/cities/slayden)
 
 After the meeting, use the minutes to identify the motion that actually passed. Ask the recorder or clerk for the adopted ordinance, any amendments and the effective date. A proposal can change during consideration, and a recent ordinance may still be waiting to appear in the code. [Tennessee agenda and minutes requirements](https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html)
+
+## Which record would settle the reading count?
+
+Ask for the current council rules and any amendments to the rule on passage. If the recorder points to an earlier vote, request the provision the council applied at that meeting. [Request the municipal records](request-municipal-records.md)

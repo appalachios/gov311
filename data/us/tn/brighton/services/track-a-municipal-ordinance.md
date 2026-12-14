@@ -13,7 +13,7 @@ sources:
   - "https://www.mtas.tennessee.edu/charter/brighton"
   - "https://www.townofbrighton.com/government/agenda_and_minutes.php"
   - "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -28,3 +28,7 @@ Brighton’s signed beer-sales ordinance records a first reading in October 2026
 To follow a proposal in Brighton, get the dated meeting notice, agenda, proposed text and attachments. The municipality reports its regular meeting schedule as “2nd Tuesday at 7:00 PM at Town Hall.” Confirm the date and location before attending. [Meeting schedule and municipal officials](https://www.mtas.tennessee.edu/directories/cities/brighton) · [Municipal meeting agendas](https://www.townofbrighton.com/government/agenda_and_minutes.php)
 
 After the meeting, use the minutes to identify the motion that actually passed. Ask the recorder or clerk for the adopted ordinance, any amendments and the effective date. A proposal can change during consideration, and a recent ordinance may still be waiting to appear in the code. [Tennessee agenda and minutes requirements](https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html)
+
+## Which record would settle the reading count?
+
+Ask for the rule in effect when the board considered Ordinance 20261013 and the rule in force today. Compare their effective dates before using the earlier vote to plan when to speak. [Request the municipal records](request-municipal-records.md)

@@ -19,7 +19,7 @@ sources:
   - "https://chattanooga.gov/stay-informed/building-codes"
   - "https://tnecd.com/?force_download=129209"
   - "https://tn-cot.maps.arcgis.com/apps/dashboards/cc2701dd6ef2463ab7944e62120d9b9e"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -38,6 +38,8 @@ For a county assessment or recorded deed, use the county where the land sits. On
 **Does Chattanooga extend into Marion County?** UT lists both counties. The Comptroller’s map shows overlap along the county line, while the 2026 Census boundary files place the city in Hamilton alone. The 2025 state tax report also lists Chattanooga’s assessments under Hamilton. The Comptroller cautions that its dashboard does not establish legal boundaries. [UT municipal directory](https://www.mtas.tennessee.edu/directories/cities/chattanooga) · [Comptroller boundary records](https://comptroller.tn.gov/office-functions/pa/gisredistricting/municipal-boundaries.html) · [Census city boundaries](https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_47_place.zip) · [State tax report](https://comptroller.tn.gov/content/dam/cot/pa/documents/tax-aggregate-reports/2025TaxAggregateReport.pdf)
 
 Voters kept the affected Elder Mountain land in Chattanooga in 2013. The court allowed residents of partly affected lots to vote even if their homes were outside the proposed change. To establish which side of a particular lot the city serves, compare the adopted annexation exhibit with the recorded deed and the county line. [Annexation maps, election results and parcel records](find-the-annexation-record.md)
+
+If the two map searches point to different offices, give both registers the tract and plat references. Request the recorded instruments from [Hamilton County](../../hamilton-county/services/get-a-deed.md) and [Marion County](../../marion-county/services/get-a-deed.md). [Ask Chattanooga for the adopted map](request-municipal-records.md) and legal description for that tract. Confirm where the work will take place on a split parcel before applying for a permit.
 
 ## More municipal services
 

@@ -15,7 +15,7 @@ sources:
   - "https://www.mtas.tennessee.edu/code/municipal-code-oneida"
   - "https://www.mtas.tennessee.edu/charter/oneida"
   - "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html"
-last_verified: 2026-11-22
+last_verified: 2026-12-13
 verified_by: codex
 trust: draft
 human_review:
@@ -32,3 +32,7 @@ To follow a proposal in Oneida, get the dated meeting notice, agenda, proposed t
 For a change to the code, match the proposed chapter or section number to the one in the signed amendment. [Code adoption, § 7](https://www.mtas.tennessee.edu/system/files/codes/oneida-cao.pdf#page=3)
 
 After the meeting, use the minutes to identify the motion that actually passed. Ask the recorder or clerk for the adopted ordinance, any amendments and the effective date. A proposal can change during consideration, and a recent ordinance may still be waiting to appear in the code. [Tennessee agenda and minutes requirements](https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-open-meetings-act-faqs.html)
+
+## Which record would settle the reading count?
+
+Ask for the standing rule in effect on the meeting date and the ordinance that adopted the code. Compare the rule for ordinary measures with the procedure used to adopt the code itself. [Request the municipal records](request-municipal-records.md)
