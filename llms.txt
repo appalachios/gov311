@@ -11,6 +11,10 @@ Find the person's city below, or start with the county if they live outside city
   - source-checked · Checked by codex on 2026-12-13.
 - [Apply for a federal job through USAJOBS](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-a-federal-job.md): Filter openings by location and agency, attach your records in USAJOBS and finish the application with the hiring agency.
   - source-checked · Checked by codex on 2026-12-13.
+- [Apply in person for an adult U.S. passport](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-an-adult-passport.md): Find a passport acceptance facility, prepare Form DS-11 and check which payments and original documents to bring.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Apply for USDA conservation assistance on farm or forest land](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-farm-conservation.md): Discuss the resource concern with a local planner and check the ranking date for the Environmental Quality Incentives Program.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Register an organization and apply for a federal grant on Grants.gov](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-federal-grant.md): Check your organization’s SAM.gov registration, give the right person permission to submit, and track the application after it leaves Grants.gov.
   - source-checked · Checked by codex on 2026-12-13.
 - [Complete the FAFSA and check that everyone signed](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/apply-for-federal-student-aid.md): File the Free Application for Federal Student Aid for the school year you’ll attend. Find out what to do if your section is complete and the form is still pending.
@@ -33,29 +37,59 @@ Find the person's city below, or start with the county if they live outside city
   - source-checked · Checked by codex on 2026-12-13.
 - [Check SBA disaster loans for a home, rental, business or nonprofit](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/check-sba-disaster-loans.md): The Small Business Administration offers disaster loans for more than businesses. Look up the declaration for your county and choose the loan for your type of loss.
   - source-checked · Checked by codex on 2026-12-13.
+- [Compare federal student loan repayment plans and apply](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/compare-federal-student-loan-repayment.md): Identify the company handling each loan, compare estimated monthly and total payments, then submit the repayment plan application.
+  - source-checked · Checked by codex on 2026-12-13.
 - [File and track a VA disability compensation claim](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/file-a-va-disability-claim.md): File a new claim or request an increase, check what evidence the VA needs and follow the claim after you submit it.
   - source-checked · Checked by codex on 2026-12-13.
 - [File an employment discrimination charge with the EEOC](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/file-an-employment-discrimination-charge.md): Check the filing deadline and the steps between an initial inquiry and a signed charge of workplace discrimination.
   - source-checked · Checked by codex on 2026-12-13.
+- [Find a federal court case or bankruptcy filing](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-a-federal-court-case.md): Use the nationwide case index if you do not know the court. Ask the clerk about older files and courthouse access.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Trace a retirement plan from a former employer or union](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-a-lost-retirement-plan.md): Find the administrator of an old workplace retirement plan. If the plan ended, check whether the Pension Benefit Guaranty Corporation holds an unclaimed benefit.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find a federal contract opportunity on SAM.gov](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-federal-contract-opportunities.md): Search without an account, distinguish a solicitation from an award notice and check the registration needed to bid directly.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Ask USPS to search for missing mail or a lost package](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-missing-mail.md): Check tracking, submit a Missing Mail search and see whether a separate refund or insurance claim applies.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find the county for a US street address](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/find-the-county-for-an-address.md): Use the Census Geocoder to identify the county for a matched address, then check local boundaries if the parcel is near a city or county line.
   - source-checked · Checked by codex on 2026-11-22.
+- [Check whether a federal bill changed the law](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/follow-a-federal-bill.md): Compare bill versions with the enacted text, then check the U.S. Code for newer changes to the section that affects you.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find a proposed federal rule and submit a comment](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/follow-a-federal-rule.md): Use the agency’s docket number to find the proposal and comment instructions. Check later publications for the final text and effective date.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Forward your mail and change your address with USPS](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/forward-mail-after-moving.md): Set up mail forwarding online or at a post office. Update agencies and financial institutions directly because some documents won’t follow you.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get a federal employer identification number from the IRS](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-an-employer-identification-number.md): Check whether your business or nonprofit needs an EIN and apply directly through the IRS without paying a fee.
   - source-checked · Checked by codex on 2026-12-13.
 - [Get an IRS transcript for a tax return, payments or wages](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-irs-tax-transcripts.md): Choose the record you need for a mortgage, missing income forms or changes to a federal tax return. Download it or check the mail options.
   - source-checked · Checked by codex on 2026-12-13.
 - [Get a Social Security proof of income letter](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/get-social-security-benefit-letter.md): Download a benefit verification letter for a housing application, a loan or another request for proof of your Social Security or SSI status.
   - source-checked · Checked by codex on 2026-12-13.
+- [Get a USDA farm number for land you own or lease](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/register-a-farm.md): Find the Farm Service Agency office, prepare ownership or lease records and ask which acreage reports apply.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Renew an adult U.S. passport online or by mail](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/renew-an-adult-passport.md): Check whether your passport and travel plans qualify for online renewal. For a mail renewal, use Form DS-82 and the address for your state and service speed.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Replace a lost Social Security card](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/replace-social-security-card.md): Start a free replacement request online. Social Security mails the card even if you visit an office to finish the request.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Report a scam payment and ask about recovering the money](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-a-scam-payment.md): Contact the company that handled the payment right away. Then report the scam to the Federal Trade Commission.
   - source-checked · Checked by codex on 2026-12-13.
 - [Report housing discrimination to HUD](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-housing-discrimination.md): Find the federal intake form and phone number for a discrimination complaint about a home, rental or housing assistance program.
   - source-checked · Checked by codex on 2026-12-13.
+- [Report identity theft and get a recovery plan](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-identity-theft.md): Report accounts or charges you don’t recognize, get an FTC recovery plan and find out who to contact for a fraud alert or credit freeze.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Ask the Labor Department about unpaid wages or overtime](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/report-unpaid-wages.md): Gather pay and work records and contact the federal Wage and Hour Division about a possible minimum wage or overtime violation.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Request records from a federal agency under FOIA](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/request-federal-agency-records.md): Identify the office holding the file, check what it has already published and send a written request for the missing records.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Request a DD214 or other military service records](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/request-military-service-records.md): Use the National Archives request tool or Standard Form 180 to get separation papers and service records. Check the extra documents for a deceased veteran.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Request a VA home loan Certificate of Eligibility](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/request-va-home-loan-eligibility.md): Find the records the VA needs, request a certificate online or through a lender, and check the separate instructions for surviving spouses.
   - source-checked · Checked by codex on 2026-12-13.
 - [Look up an IRS notice and find out how to respond](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/respond-to-irs-notice.md): Find the letter number, check whether the IRS needs a reply and locate an appointment or help with a dispute.
   - source-checked · Checked by codex on 2026-12-13.
 - [Find out when and how to sign up for Medicare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/sign-up-for-medicare.md): Check whether Medicare enrollment is automatic for you and whether to apply for Parts A and B together or add Part B later.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Find federal grants and contracts affecting a place](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/services/track-federal-awards.md): Search for the location of the work separately from the recipient’s business address. Follow the award ID to transactions and subawards.
   - source-checked · Checked by codex on 2026-12-13.
 - [Call 211 for local help with food, housing, and bills](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/_federal/help/211.md): Dial 211 or search by ZIP code to reach the local service that can refer you to a shelter, food program or help with bills.
   - source-checked · Checked by codex on 2026-12-13.
@@ -101,8 +135,20 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Check health insurance options if you’re losing TennCare](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-coverage-after-tenncare.md): Use the notice from TennCare to check for other state coverage, an appeal or an application through the federal Health Insurance Marketplace.
   - source-checked · Checked by codex on 2026-12-13.
+- [Check disaster unemployment assistance for a Tennessee job loss](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-disaster-unemployment.md): Start with a state unemployment claim after a disaster. If federal help opens for your county, return to Jobs4TN to check the separate disaster application.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Start historic preservation review for a federally supported project](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-federal-historic-review.md): Ask the federal agency about Section 106, map the area the work could affect and find Tennessee’s e106 submission instructions.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find out how many readings a Tennessee ordinance needs](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-municipal-ordinance-readings.md): Check the city charter, the board’s adopted rules and the law for the proposal before deciding whether the next vote can be final.
   - source-checked · Checked by codex on 2026-11-22.
+- [Check a Tennessee property for a USDA direct home loan](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-rural-home-loans.md): Check the address and household separately before applying to USDA Rural Development for a Section 502 direct loan.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check Tennessee and federal permits for stream or wetland work](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-stream-and-wetland-permits.md): Find out which offices need to review a culvert, bank repair, fill or other change to a waterway.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Check TVA approval for a dock or other shoreline work](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-tva-shoreline-permits.md): Confirm the land rights for your stretch of shoreline before paying for a dock plan. Find the application, drawing instructions and other permit offices.
+  - source-checked · Checked by codex on 2026-12-13.
+- [Ask TVA about a transmission easement on your property](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-tva-transmission-easement.md): Find the recorded easement and request a review before planning a driveway, fence or other work across a TVA right of way.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Check USDA home repair loans and grants for a rural Tennessee home](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/check-usda-home-repair-help.md): Use the home’s address to check the rural area map, compare the loan and grant rules and find the USDA office that takes applications.
   - source-checked · Checked by codex on 2026-12-13.
 - [Get help paying for child care in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/child-care-payment-assistance.md): The Department of Human Services explains which child care payment programs take applications or referrals and how to respond to a Smart Steps waitlist invitation.
@@ -153,6 +199,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [How a bill becomes law in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/legislative-process.md): Follow a general bill through committee, the House and Senate, and the governor. Learn when to look for a public chapter and where to check its effective date.
   - source-checked · Checked by codex on 2026-11-21.
+- [Look up a Tennessee water permit and check EPA records](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/look-up-a-water-permit.md): Match the facility, permit number and reporting period before comparing state permit data with federal compliance records.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Check whether a Tennessee property is on the National Register of Historic Places](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/look-up-historic-property.md): The Tennessee Historical Commission’s map and listing spreadsheet can help you find a historic property or district. Commission staff can check an address and explain how to propose a property for listing.
   - source-checked · Checked by codex on 2026-11-21.
 - [Make a WIC appointment in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/make-a-wic-appointment.md): A local WIC clinic takes applications for food and nutrition support during pregnancy, after birth, and for infants and young children. The Tennessee Department of Health lists clinics by county.
@@ -175,6 +223,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-11-21.
 - [Report an injury at work in Tennessee](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/report-work-injury.md): Tell your supervisor about a work injury to start a workers’ compensation claim. The Bureau of Workers’ Compensation helps injured workers who have trouble with the process.
   - source-checked · Checked by codex on 2026-11-21.
+- [Request and return a Tennessee ballot from military duty or overseas](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/request-a-military-or-overseas-ballot.md): Use the Federal Post Card Application to request a ballot from your Tennessee county. Check how to return the voted ballot and what to do if it never arrives.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Get Tennessee’s official travel guide](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/request-a-vacation-guide.md): The Tennessee Department of Tourist Development offers its vacation guide online and mails print copies on request.
   - source-checked · Checked by codex on 2026-11-21.
 - [Get a transcript or diploma from a Tennessee public high school](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/request-high-school-records.md): Ask the district where you attended high school for your records. Public charter schools handle their own requests, and Tennessee uses a separate service for high school equivalency records.
@@ -193,6 +243,8 @@ Parent guide sections, nearest first: United States federal government (us/_fede
   - source-checked · Checked by codex on 2026-12-13.
 - [Look up Tennessee campaign donations and spending](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/search-campaign-finance.md): The Registry of Election Finance publishes filings from state candidates and political action committees. You can look up financial reports, contributions, and expenditures.
   - source-checked · Checked by codex on 2026-11-21.
+- [Start a federal wildlife review for a Tennessee project](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/start-federal-wildlife-review.md): Map the full area a project may affect and get the official species list for the federal agency reviewing the work.
+  - source-checked · Checked by codex on 2026-12-13.
 - [Find and track pending bills in the Tennessee General Assembly](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/track-a-bill.md): Search the current or a past General Assembly, find both bill numbers, and read the latest action in each chamber. Use My Bills to follow proposals through the session.
   - source-checked · Checked by codex on 2026-11-21.
 - [Track a proposed amendment to the Tennessee Constitution](https://raw.githubusercontent.com/appalachios/gov311/main/data/us/tn/_state/services/track-a-constitutional-amendment.md): Follow a proposed constitutional change across two General Assemblies, find the text voters saw, and look up the statewide election result.
